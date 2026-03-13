@@ -18,5 +18,7 @@
 
     <modules>
         <module>1-common-models</module>
+        <module>2-sensors</module>
+        <module>2-sensors</module>
     </modules>
 </project>
