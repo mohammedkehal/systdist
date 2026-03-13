@@ -20,5 +20,6 @@
         <module>1-common-models</module>
         <module>2-sensors</module>
         <module>2-sensors</module>
+        <module>3-actuators</module>
     </modules>
 </project>
