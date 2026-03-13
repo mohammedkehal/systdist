@@ -18,9 +18,5 @@
 
     <modules>
         <module>1-common-models</module>
-        <module>2-sensors</module>
-        <module>3-actuators</module>
-        <module>4-central-service</module>
-        <module>5-web-dashboard</module>
     </modules>
 </project>
