@@ -30,6 +30,7 @@
         <module>sensor-flux-ws</module>
         <module>sensor-poll-rest</module>
         <module>sensor-camera-rmi</module>
+        <module>sensor-noise-tcp</module>
     </modules>
 
 </project>
