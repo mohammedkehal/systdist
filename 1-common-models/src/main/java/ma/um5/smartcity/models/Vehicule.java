@@ -11,6 +11,7 @@ public class Vehicule implements Serializable {
     private String routeActuelle;
     private Date timestamp;
 
+
     public Vehicule() {} // Requis par JAX-WS / JSON
 
     public Vehicule(String id, String type, String routeActuelle) {
@@ -30,3 +31,5 @@ public class Vehicule implements Serializable {
     public Date getTimestamp() { return timestamp; }
     public void setTimestamp(Date timestamp) { this.timestamp = timestamp; }
 }
+
+

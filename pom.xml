@@ -21,5 +21,6 @@
         <module>2-sensors</module>
         <module>2-sensors</module>
         <module>3-actuators</module>
+        <module>4-central-service</module>
     </modules>
 </project>
