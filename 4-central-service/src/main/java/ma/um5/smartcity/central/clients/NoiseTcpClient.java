@@ -8,19 +8,39 @@ public class NoiseTcpClient {
     private static final String SERVER_ADDRESS = "localhost";
     private static final int TCP_PORT = 9090;
 
+    /**
+     * Méthode utilisée par l'Orchestrateur pour lire une seule donnée
+     * sans bloquer tout le système.
+     */
+    public String recevoirUneDonnee() {
+        try (Socket socket = new Socket(SERVER_ADDRESS, TCP_PORT);
+             BufferedReader in = new BufferedReader(new InputStreamReader(socket.getInputStream()))) {
+
+            // On lit la première ligne envoyée par le serveur TCP
+            return in.readLine();
+
+        } catch (Exception e) {
+            // On ne print pas l'erreur complète pour ne pas polluer la console de l'orchestrateur
+            return null;
+        }
+    }
+
+    /**
+     * Ta méthode originale pour tester en continu (Boucle de test)
+     */
     public void ecouterBruit() {
         System.out.println("Service Central : Connexion au capteur de bruit (TCP)...");
 
         try (Socket socket = new Socket(SERVER_ADDRESS, TCP_PORT);
              BufferedReader in = new BufferedReader(new InputStreamReader(socket.getInputStream()))) {
 
-            System.out.println("✅ Connecté ! Écoute des niveaux sonores (appuyez sur Stop pour quitter) :");
+            System.out.println("✅ Connecté ! Écoute des niveaux sonores :");
 
             String donnees;
-            // On lit les 3 premières alertes pour le test, puis on arrête
             int compteur = 0;
+            // On lit les 3 premières lignes pour le test
             while ((donnees = in.readLine()) != null && compteur < 3) {
-                System.out.println("   -> Nuisance sonore détectée : " + donnees);
+                System.out.println("   -> Nuisance sonore détectée : " + donnees + " dB");
                 compteur++;
             }
 

@@ -1,0 +1,1364 @@
+2026-03-15 17:58:51;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 586,48 ppm
+2026-03-15 17:58:51;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 17:58:53;smartcity-traffic;Zone-Rabat-Centre;Trafic : 25 véhicules détectés.
+2026-03-15 17:58:53;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":95} dB
+2026-03-15 17:58:58;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 581,52 ppm
+2026-03-15 17:58:58;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 17:58:58;smartcity-traffic;Zone-Rabat-Centre;Trafic : 28 véhicules détectés.
+2026-03-15 17:58:58;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":99} dB
+2026-03-15 17:59:03;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 533,09 ppm
+2026-03-15 17:59:03;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 17:59:03;smartcity-traffic;Zone-Rabat-Centre;Trafic : 29 véhicules détectés.
+2026-03-15 17:59:03;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":85} dB
+2026-03-15 17:59:08;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 500,03 ppm
+2026-03-15 17:59:08;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 17:59:08;smartcity-traffic;Zone-Rabat-Centre;Trafic : 24 véhicules détectés.
+2026-03-15 17:59:08;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":48} dB
+2026-03-15 17:59:13;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 346,41 ppm
+2026-03-15 17:59:13;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 17:59:13;smartcity-traffic;Zone-Rabat-Centre;Trafic : 36 véhicules détectés.
+2026-03-15 17:59:13;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":95} dB
+2026-03-15 17:59:18;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 314,75 ppm
+2026-03-15 17:59:18;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 17:59:18;smartcity-traffic;Zone-Rabat-Centre;Trafic : 14 véhicules détectés.
+2026-03-15 17:59:18;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":99} dB
+2026-03-15 17:59:23;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 301,61 ppm
+2026-03-15 17:59:23;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 17:59:23;smartcity-traffic;Zone-Rabat-Centre;Trafic : 28 véhicules détectés.
+2026-03-15 17:59:23;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":80} dB
+2026-03-15 17:59:28;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 331,95 ppm
+2026-03-15 17:59:28;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 17:59:28;smartcity-traffic;Zone-Rabat-Centre;Trafic : 14 véhicules détectés.
+2026-03-15 17:59:28;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":96} dB
+2026-03-15 17:59:33;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 519,43 ppm
+2026-03-15 17:59:33;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 17:59:33;smartcity-traffic;Zone-Rabat-Centre;Trafic : 45 véhicules détectés.
+2026-03-15 17:59:33;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":81} dB
+2026-03-15 17:59:38;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 454,01 ppm
+2026-03-15 17:59:38;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 17:59:38;smartcity-traffic;Zone-Rabat-Centre;Trafic : 36 véhicules détectés.
+2026-03-15 17:59:38;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":58} dB
+2026-03-15 17:59:43;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 340,35 ppm
+2026-03-15 17:59:43;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 17:59:43;smartcity-traffic;Zone-Rabat-Centre;Trafic : 10 véhicules détectés.
+2026-03-15 17:59:43;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":88} dB
+2026-03-15 17:59:48;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 499,11 ppm
+2026-03-15 17:59:48;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 17:59:48;smartcity-traffic;Zone-Rabat-Centre;Trafic : 13 véhicules détectés.
+2026-03-15 17:59:48;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":92} dB
+2026-03-15 17:59:53;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 456,27 ppm
+2026-03-15 17:59:53;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 17:59:53;smartcity-traffic;Zone-Rabat-Centre;Trafic : 13 véhicules détectés.
+2026-03-15 17:59:53;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":64} dB
+2026-03-15 17:59:58;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 311,54 ppm
+2026-03-15 17:59:58;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 17:59:59;smartcity-traffic;Zone-Rabat-Centre;Trafic : 17 véhicules détectés.
+2026-03-15 17:59:59;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":59} dB
+2026-03-15 18:00:04;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 315,67 ppm
+2026-03-15 18:00:04;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:00:04;smartcity-traffic;Zone-Rabat-Centre;Trafic : 17 véhicules détectés.
+2026-03-15 18:00:04;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":52} dB
+2026-03-15 18:00:09;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 377,89 ppm
+2026-03-15 18:00:09;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:00:09;smartcity-traffic;Zone-Rabat-Centre;Trafic : 40 véhicules détectés.
+2026-03-15 18:00:09;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":45} dB
+2026-03-15 18:00:14;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 323,63 ppm
+2026-03-15 18:00:14;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:00:14;smartcity-traffic;Zone-Rabat-Centre;Trafic : 26 véhicules détectés.
+2026-03-15 18:00:14;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":40} dB
+2026-03-15 18:00:19;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 410,25 ppm
+2026-03-15 18:00:19;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:00:19;smartcity-traffic;Zone-Rabat-Centre;Trafic : 10 véhicules détectés.
+2026-03-15 18:00:19;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":40} dB
+2026-03-15 18:00:24;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 321,43 ppm
+2026-03-15 18:00:24;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:00:24;smartcity-traffic;Zone-Rabat-Centre;Trafic : 12 véhicules détectés.
+2026-03-15 18:00:24;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":52} dB
+2026-03-15 18:00:29;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 585,57 ppm
+2026-03-15 18:00:29;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:00:29;smartcity-traffic;Zone-Rabat-Centre;Trafic : 22 véhicules détectés.
+2026-03-15 18:00:29;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":67} dB
+2026-03-15 18:00:34;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 572,88 ppm
+2026-03-15 18:00:34;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:00:34;smartcity-traffic;Zone-Rabat-Centre;Trafic : 38 véhicules détectés.
+2026-03-15 18:00:34;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":94} dB
+2026-03-15 18:00:39;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 383,72 ppm
+2026-03-15 18:00:39;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:00:39;smartcity-traffic;Zone-Rabat-Centre;Trafic : 16 véhicules détectés.
+2026-03-15 18:00:39;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":71} dB
+2026-03-15 18:00:44;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 537,82 ppm
+2026-03-15 18:00:44;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:00:44;smartcity-traffic;Zone-Rabat-Centre;Trafic : 19 véhicules détectés.
+2026-03-15 18:00:44;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":90} dB
+2026-03-15 18:00:49;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 581,19 ppm
+2026-03-15 18:00:49;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:00:49;smartcity-traffic;Zone-Rabat-Centre;Trafic : 45 véhicules détectés.
+2026-03-15 18:00:49;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":50} dB
+2026-03-15 18:00:55;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 411,27 ppm
+2026-03-15 18:00:55;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:00:55;smartcity-traffic;Zone-Rabat-Centre;Trafic : 37 véhicules détectés.
+2026-03-15 18:00:55;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":57} dB
+2026-03-15 18:01:00;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 333,41 ppm
+2026-03-15 18:01:00;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:01:00;smartcity-traffic;Zone-Rabat-Centre;Trafic : 30 véhicules détectés.
+2026-03-15 18:01:00;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":60} dB
+2026-03-15 18:01:05;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 482,35 ppm
+2026-03-15 18:01:05;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:01:05;smartcity-traffic;Zone-Rabat-Centre;Trafic : 40 véhicules détectés.
+2026-03-15 18:01:05;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":56} dB
+2026-03-15 18:01:10;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:01:10;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 310,11 ppm
+2026-03-15 18:01:10;smartcity-traffic;Zone-Rabat-Centre;Trafic : 10 véhicules détectés.
+2026-03-15 18:01:10;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":66} dB
+2026-03-15 18:01:15;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 306,68 ppm
+2026-03-15 18:01:15;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:01:15;smartcity-traffic;Zone-Rabat-Centre;Trafic : 38 véhicules détectés.
+2026-03-15 18:01:15;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":56} dB
+2026-03-15 18:01:20;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 512,46 ppm
+2026-03-15 18:01:20;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:01:20;smartcity-traffic;Zone-Rabat-Centre;Trafic : 44 véhicules détectés.
+2026-03-15 18:01:20;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":55} dB
+2026-03-15 18:01:25;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 397,04 ppm
+2026-03-15 18:01:25;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:01:25;smartcity-traffic;Zone-Rabat-Centre;Trafic : 28 véhicules détectés.
+2026-03-15 18:01:25;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":72} dB
+2026-03-15 18:01:30;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:01:30;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 434,28 ppm
+2026-03-15 18:01:30;smartcity-traffic;Zone-Rabat-Centre;Trafic : 43 véhicules détectés.
+2026-03-15 18:01:30;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":85} dB
+2026-03-15 18:01:35;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 563,40 ppm
+2026-03-15 18:01:35;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:01:35;smartcity-traffic;Zone-Rabat-Centre;Trafic : 31 véhicules détectés.
+2026-03-15 18:01:35;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":81} dB
+2026-03-15 18:01:40;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 330,04 ppm
+2026-03-15 18:01:40;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:01:40;smartcity-traffic;Zone-Rabat-Centre;Trafic : 46 véhicules détectés.
+2026-03-15 18:01:40;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":86} dB
+2026-03-15 18:01:46;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 535,23 ppm
+2026-03-15 18:01:46;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:01:46;smartcity-traffic;Zone-Rabat-Centre;Trafic : 23 véhicules détectés.
+2026-03-15 18:01:46;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":85} dB
+2026-03-15 18:01:51;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 433,21 ppm
+2026-03-15 18:01:51;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:01:51;smartcity-traffic;Zone-Rabat-Centre;Trafic : 35 véhicules détectés.
+2026-03-15 18:01:51;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":91} dB
+2026-03-15 18:01:56;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 473,20 ppm
+2026-03-15 18:01:56;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:01:56;smartcity-traffic;Zone-Rabat-Centre;Trafic : 42 véhicules détectés.
+2026-03-15 18:01:56;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":73} dB
+2026-03-15 18:02:01;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 327,82 ppm
+2026-03-15 18:02:01;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:02:01;smartcity-traffic;Zone-Rabat-Centre;Trafic : 36 véhicules détectés.
+2026-03-15 18:02:01;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":77} dB
+2026-03-15 18:02:06;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 555,71 ppm
+2026-03-15 18:02:06;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:02:06;smartcity-traffic;Zone-Rabat-Centre;Trafic : 45 véhicules détectés.
+2026-03-15 18:02:06;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":62} dB
+2026-03-15 18:02:11;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 501,34 ppm
+2026-03-15 18:02:11;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:02:11;smartcity-traffic;Zone-Rabat-Centre;Trafic : 26 véhicules détectés.
+2026-03-15 18:02:11;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":79} dB
+2026-03-15 18:02:16;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 428,36 ppm
+2026-03-15 18:02:16;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:02:16;smartcity-traffic;Zone-Rabat-Centre;Trafic : 27 véhicules détectés.
+2026-03-15 18:02:16;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":91} dB
+2026-03-15 18:02:21;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 519,98 ppm
+2026-03-15 18:02:21;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:02:21;smartcity-traffic;Zone-Rabat-Centre;Trafic : 48 véhicules détectés.
+2026-03-15 18:02:21;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":96} dB
+2026-03-15 18:02:26;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 341,20 ppm
+2026-03-15 18:02:26;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:02:26;smartcity-traffic;Zone-Rabat-Centre;Trafic : 40 véhicules détectés.
+2026-03-15 18:02:26;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":58} dB
+2026-03-15 18:02:31;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 452,23 ppm
+2026-03-15 18:02:31;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:02:31;smartcity-traffic;Zone-Rabat-Centre;Trafic : 23 véhicules détectés.
+2026-03-15 18:02:31;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":80} dB
+2026-03-15 18:02:36;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 452,63 ppm
+2026-03-15 18:02:36;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:02:36;smartcity-traffic;Zone-Rabat-Centre;Trafic : 45 véhicules détectés.
+2026-03-15 18:02:36;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":99} dB
+2026-03-15 18:02:41;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 595,12 ppm
+2026-03-15 18:02:41;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:02:41;smartcity-traffic;Zone-Rabat-Centre;Trafic : 12 véhicules détectés.
+2026-03-15 18:02:41;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":46} dB
+2026-03-15 18:02:46;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 562,67 ppm
+2026-03-15 18:02:46;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:02:46;smartcity-traffic;Zone-Rabat-Centre;Trafic : 44 véhicules détectés.
+2026-03-15 18:02:46;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":56} dB
+2026-03-15 18:02:51;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 564,38 ppm
+2026-03-15 18:02:51;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:02:51;smartcity-traffic;Zone-Rabat-Centre;Trafic : 35 véhicules détectés.
+2026-03-15 18:02:51;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":76} dB
+2026-03-15 18:02:56;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 544,95 ppm
+2026-03-15 18:02:56;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:02:57;smartcity-traffic;Zone-Rabat-Centre;Trafic : 48 véhicules détectés.
+2026-03-15 18:02:57;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":84} dB
+2026-03-15 18:03:02;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 368,26 ppm
+2026-03-15 18:03:02;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:03:02;smartcity-traffic;Zone-Rabat-Centre;Trafic : 43 véhicules détectés.
+2026-03-15 18:03:02;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":75} dB
+2026-03-15 18:03:07;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 487,89 ppm
+2026-03-15 18:03:07;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:03:07;smartcity-traffic;Zone-Rabat-Centre;Trafic : 13 véhicules détectés.
+2026-03-15 18:03:07;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":59} dB
+2026-03-15 18:03:12;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 386,45 ppm
+2026-03-15 18:03:12;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:03:12;smartcity-traffic;Zone-Rabat-Centre;Trafic : 15 véhicules détectés.
+2026-03-15 18:03:12;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":47} dB
+2026-03-15 18:03:17;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 551,07 ppm
+2026-03-15 18:03:17;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:03:17;smartcity-traffic;Zone-Rabat-Centre;Trafic : 38 véhicules détectés.
+2026-03-15 18:03:17;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":62} dB
+2026-03-15 18:03:22;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 596,21 ppm
+2026-03-15 18:03:22;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:03:22;smartcity-traffic;Zone-Rabat-Centre;Trafic : 25 véhicules détectés.
+2026-03-15 18:03:22;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":41} dB
+2026-03-15 18:03:27;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 400,84 ppm
+2026-03-15 18:03:27;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:03:27;smartcity-traffic;Zone-Rabat-Centre;Trafic : 30 véhicules détectés.
+2026-03-15 18:03:27;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":41} dB
+2026-03-15 18:03:32;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 487,35 ppm
+2026-03-15 18:03:32;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:03:32;smartcity-traffic;Zone-Rabat-Centre;Trafic : 20 véhicules détectés.
+2026-03-15 18:03:32;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":42} dB
+2026-03-15 18:03:37;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 305,69 ppm
+2026-03-15 18:03:37;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:03:37;smartcity-traffic;Zone-Rabat-Centre;Trafic : 38 véhicules détectés.
+2026-03-15 18:03:37;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":81} dB
+2026-03-15 18:03:42;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 334,07 ppm
+2026-03-15 18:03:42;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:03:42;smartcity-traffic;Zone-Rabat-Centre;Trafic : 32 véhicules détectés.
+2026-03-15 18:03:42;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":94} dB
+2026-03-15 18:03:47;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 496,37 ppm
+2026-03-15 18:03:47;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:03:47;smartcity-traffic;Zone-Rabat-Centre;Trafic : 23 véhicules détectés.
+2026-03-15 18:03:47;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":87} dB
+2026-03-15 18:03:52;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 461,92 ppm
+2026-03-15 18:03:52;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:03:52;smartcity-traffic;Zone-Rabat-Centre;Trafic : 33 véhicules détectés.
+2026-03-15 18:03:52;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":65} dB
+2026-03-15 18:03:57;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 527,85 ppm
+2026-03-15 18:03:57;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:03:57;smartcity-traffic;Zone-Rabat-Centre;Trafic : 46 véhicules détectés.
+2026-03-15 18:03:57;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":70} dB
+2026-03-15 18:04:02;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 578,75 ppm
+2026-03-15 18:04:02;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:04:02;smartcity-traffic;Zone-Rabat-Centre;Trafic : 31 véhicules détectés.
+2026-03-15 18:04:02;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":54} dB
+2026-03-15 18:04:07;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 582,73 ppm
+2026-03-15 18:04:07;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:04:07;smartcity-traffic;Zone-Rabat-Centre;Trafic : 48 véhicules détectés.
+2026-03-15 18:04:07;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":78} dB
+2026-03-15 18:04:12;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 310,16 ppm
+2026-03-15 18:04:12;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:04:12;smartcity-traffic;Zone-Rabat-Centre;Trafic : 33 véhicules détectés.
+2026-03-15 18:04:12;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":73} dB
+2026-03-15 18:04:17;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 342,20 ppm
+2026-03-15 18:04:17;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:04:17;smartcity-traffic;Zone-Rabat-Centre;Trafic : 41 véhicules détectés.
+2026-03-15 18:04:17;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":67} dB
+2026-03-15 18:04:22;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 324,25 ppm
+2026-03-15 18:04:22;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:04:23;smartcity-traffic;Zone-Rabat-Centre;Trafic : 28 véhicules détectés.
+2026-03-15 18:04:23;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":98} dB
+2026-03-15 18:04:28;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 517,82 ppm
+2026-03-15 18:04:28;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:04:28;smartcity-traffic;Zone-Rabat-Centre;Trafic : 39 véhicules détectés.
+2026-03-15 18:04:28;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":92} dB
+2026-03-15 18:04:33;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 344,14 ppm
+2026-03-15 18:04:33;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:04:33;smartcity-traffic;Zone-Rabat-Centre;Trafic : 22 véhicules détectés.
+2026-03-15 18:04:33;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":80} dB
+2026-03-15 18:04:38;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 500,50 ppm
+2026-03-15 18:04:38;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:04:38;smartcity-traffic;Zone-Rabat-Centre;Trafic : 44 véhicules détectés.
+2026-03-15 18:04:38;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":65} dB
+2026-03-15 18:04:43;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 362,11 ppm
+2026-03-15 18:04:43;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:04:43;smartcity-traffic;Zone-Rabat-Centre;Trafic : 12 véhicules détectés.
+2026-03-15 18:04:43;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":66} dB
+2026-03-15 18:04:48;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 502,50 ppm
+2026-03-15 18:04:48;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:04:48;smartcity-traffic;Zone-Rabat-Centre;Trafic : 48 véhicules détectés.
+2026-03-15 18:04:48;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":69} dB
+2026-03-15 18:04:53;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 490,96 ppm
+2026-03-15 18:04:53;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:04:53;smartcity-traffic;Zone-Rabat-Centre;Trafic : 34 véhicules détectés.
+2026-03-15 18:04:53;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":61} dB
+2026-03-15 18:04:58;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 318,50 ppm
+2026-03-15 18:04:58;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:04:58;smartcity-traffic;Zone-Rabat-Centre;Trafic : 39 véhicules détectés.
+2026-03-15 18:04:58;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":45} dB
+2026-03-15 18:05:03;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 338,33 ppm
+2026-03-15 18:05:03;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:05:03;smartcity-traffic;Zone-Rabat-Centre;Trafic : 40 véhicules détectés.
+2026-03-15 18:05:03;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":44} dB
+2026-03-15 18:05:08;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 343,22 ppm
+2026-03-15 18:05:08;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:05:08;smartcity-traffic;Zone-Rabat-Centre;Trafic : 42 véhicules détectés.
+2026-03-15 18:05:08;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":91} dB
+2026-03-15 18:05:13;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:05:13;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 440,51 ppm
+2026-03-15 18:05:13;smartcity-traffic;Zone-Rabat-Centre;Trafic : 24 véhicules détectés.
+2026-03-15 18:05:13;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":90} dB
+2026-03-15 18:05:18;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 446,38 ppm
+2026-03-15 18:05:18;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:05:18;smartcity-traffic;Zone-Rabat-Centre;Trafic : 17 véhicules détectés.
+2026-03-15 18:05:18;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":99} dB
+2026-03-15 18:05:23;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 553,16 ppm
+2026-03-15 18:05:23;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:05:23;smartcity-traffic;Zone-Rabat-Centre;Trafic : 11 véhicules détectés.
+2026-03-15 18:05:23;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":43} dB
+2026-03-15 18:05:28;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 542,59 ppm
+2026-03-15 18:05:28;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:05:28;smartcity-traffic;Zone-Rabat-Centre;Trafic : 44 véhicules détectés.
+2026-03-15 18:05:28;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":85} dB
+2026-03-15 18:05:34;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 462,02 ppm
+2026-03-15 18:05:34;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:05:34;smartcity-traffic;Zone-Rabat-Centre;Trafic : 46 véhicules détectés.
+2026-03-15 18:05:34;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":82} dB
+2026-03-15 18:05:39;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 327,36 ppm
+2026-03-15 18:05:39;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:05:39;smartcity-traffic;Zone-Rabat-Centre;Trafic : 39 véhicules détectés.
+2026-03-15 18:05:39;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":51} dB
+2026-03-15 18:05:44;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 392,01 ppm
+2026-03-15 18:05:44;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:05:44;smartcity-traffic;Zone-Rabat-Centre;Trafic : 28 véhicules détectés.
+2026-03-15 18:05:44;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":86} dB
+2026-03-15 18:05:49;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 589,11 ppm
+2026-03-15 18:05:49;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:05:49;smartcity-traffic;Zone-Rabat-Centre;Trafic : 48 véhicules détectés.
+2026-03-15 18:05:49;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":55} dB
+2026-03-15 18:05:54;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 370,96 ppm
+2026-03-15 18:05:54;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:05:54;smartcity-traffic;Zone-Rabat-Centre;Trafic : 35 véhicules détectés.
+2026-03-15 18:05:54;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":50} dB
+2026-03-15 18:05:59;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 337,49 ppm
+2026-03-15 18:05:59;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:05:59;smartcity-traffic;Zone-Rabat-Centre;Trafic : 35 véhicules détectés.
+2026-03-15 18:05:59;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":66} dB
+2026-03-15 18:06:04;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:06:04;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 354,08 ppm
+2026-03-15 18:06:04;smartcity-traffic;Zone-Rabat-Centre;Trafic : 23 véhicules détectés.
+2026-03-15 18:06:04;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":62} dB
+2026-03-15 18:06:09;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 473,45 ppm
+2026-03-15 18:06:09;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:06:09;smartcity-traffic;Zone-Rabat-Centre;Trafic : 41 véhicules détectés.
+2026-03-15 18:06:09;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":81} dB
+2026-03-15 18:06:14;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 377,94 ppm
+2026-03-15 18:06:14;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:06:14;smartcity-traffic;Zone-Rabat-Centre;Trafic : 20 véhicules détectés.
+2026-03-15 18:06:14;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":84} dB
+2026-03-15 18:06:19;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:06:19;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 546,61 ppm
+2026-03-15 18:06:19;smartcity-traffic;Zone-Rabat-Centre;Trafic : 17 véhicules détectés.
+2026-03-15 18:06:19;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":84} dB
+2026-03-15 18:06:24;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 441,07 ppm
+2026-03-15 18:06:24;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:06:24;smartcity-traffic;Zone-Rabat-Centre;Trafic : 32 véhicules détectés.
+2026-03-15 18:06:24;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":93} dB
+2026-03-15 18:06:29;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:06:29;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 550,74 ppm
+2026-03-15 18:06:29;smartcity-traffic;Zone-Rabat-Centre;Trafic : 26 véhicules détectés.
+2026-03-15 18:06:29;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":99} dB
+2026-03-15 18:06:34;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 448,47 ppm
+2026-03-15 18:06:34;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:06:34;smartcity-traffic;Zone-Rabat-Centre;Trafic : 22 véhicules détectés.
+2026-03-15 18:06:34;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":98} dB
+2026-03-15 18:06:39;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 350,46 ppm
+2026-03-15 18:06:39;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:06:39;smartcity-traffic;Zone-Rabat-Centre;Trafic : 18 véhicules détectés.
+2026-03-15 18:06:39;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":66} dB
+2026-03-15 18:06:44;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 440,10 ppm
+2026-03-15 18:06:44;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:06:44;smartcity-traffic;Zone-Rabat-Centre;Trafic : 12 véhicules détectés.
+2026-03-15 18:06:44;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":68} dB
+2026-03-15 18:06:49;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:06:49;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 526,36 ppm
+2026-03-15 18:06:49;smartcity-traffic;Zone-Rabat-Centre;Trafic : 13 véhicules détectés.
+2026-03-15 18:06:49;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":99} dB
+2026-03-15 18:06:54;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 487,90 ppm
+2026-03-15 18:06:54;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:06:55;smartcity-traffic;Zone-Rabat-Centre;Trafic : 49 véhicules détectés.
+2026-03-15 18:06:55;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":73} dB
+2026-03-15 18:07:00;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 455,86 ppm
+2026-03-15 18:07:00;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:07:00;smartcity-traffic;Zone-Rabat-Centre;Trafic : 35 véhicules détectés.
+2026-03-15 18:07:00;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":79} dB
+2026-03-15 18:07:05;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 562,97 ppm
+2026-03-15 18:07:05;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:07:05;smartcity-traffic;Zone-Rabat-Centre;Trafic : 45 véhicules détectés.
+2026-03-15 18:07:05;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":56} dB
+2026-03-15 18:07:10;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 488,58 ppm
+2026-03-15 18:07:10;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:07:10;smartcity-traffic;Zone-Rabat-Centre;Trafic : 14 véhicules détectés.
+2026-03-15 18:07:10;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":89} dB
+2026-03-15 18:07:15;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 545,57 ppm
+2026-03-15 18:07:15;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:07:15;smartcity-traffic;Zone-Rabat-Centre;Trafic : 39 véhicules détectés.
+2026-03-15 18:07:15;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":53} dB
+2026-03-15 18:07:20;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 493,29 ppm
+2026-03-15 18:07:20;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:07:20;smartcity-traffic;Zone-Rabat-Centre;Trafic : 11 véhicules détectés.
+2026-03-15 18:07:20;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":55} dB
+2026-03-15 18:07:25;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 412,37 ppm
+2026-03-15 18:07:25;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:07:25;smartcity-traffic;Zone-Rabat-Centre;Trafic : 16 véhicules détectés.
+2026-03-15 18:07:25;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":52} dB
+2026-03-15 18:07:30;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 454,49 ppm
+2026-03-15 18:07:30;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:07:30;smartcity-traffic;Zone-Rabat-Centre;Trafic : 10 véhicules détectés.
+2026-03-15 18:07:30;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":54} dB
+2026-03-15 18:07:35;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 520,42 ppm
+2026-03-15 18:07:35;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:07:35;smartcity-traffic;Zone-Rabat-Centre;Trafic : 15 véhicules détectés.
+2026-03-15 18:07:35;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":99} dB
+2026-03-15 18:07:40;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 510,03 ppm
+2026-03-15 18:07:40;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:07:40;smartcity-traffic;Zone-Rabat-Centre;Trafic : 25 véhicules détectés.
+2026-03-15 18:07:40;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":69} dB
+2026-03-15 18:07:46;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 531,01 ppm
+2026-03-15 18:07:46;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:07:46;smartcity-traffic;Zone-Rabat-Centre;Trafic : 42 véhicules détectés.
+2026-03-15 18:07:46;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":80} dB
+2026-03-15 18:07:51;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:07:51;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 539,80 ppm
+2026-03-15 18:07:51;smartcity-traffic;Zone-Rabat-Centre;Trafic : 41 véhicules détectés.
+2026-03-15 18:07:51;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":97} dB
+2026-03-15 18:07:56;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 493,25 ppm
+2026-03-15 18:07:56;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:07:56;smartcity-traffic;Zone-Rabat-Centre;Trafic : 37 véhicules détectés.
+2026-03-15 18:07:56;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":86} dB
+2026-03-15 18:08:01;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 526,70 ppm
+2026-03-15 18:08:01;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:08:01;smartcity-traffic;Zone-Rabat-Centre;Trafic : 15 véhicules détectés.
+2026-03-15 18:08:01;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":80} dB
+2026-03-15 18:08:06;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 368,33 ppm
+2026-03-15 18:08:06;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:08:06;smartcity-traffic;Zone-Rabat-Centre;Trafic : 48 véhicules détectés.
+2026-03-15 18:08:06;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":51} dB
+2026-03-15 18:08:11;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 399,36 ppm
+2026-03-15 18:08:11;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:08:11;smartcity-traffic;Zone-Rabat-Centre;Trafic : 12 véhicules détectés.
+2026-03-15 18:08:11;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":47} dB
+2026-03-15 18:08:16;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 547,81 ppm
+2026-03-15 18:08:16;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:08:16;smartcity-traffic;Zone-Rabat-Centre;Trafic : 24 véhicules détectés.
+2026-03-15 18:08:16;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":41} dB
+2026-03-15 18:08:21;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 431,29 ppm
+2026-03-15 18:08:21;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:08:21;smartcity-traffic;Zone-Rabat-Centre;Trafic : 48 véhicules détectés.
+2026-03-15 18:08:21;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":44} dB
+2026-03-15 18:08:26;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 405,11 ppm
+2026-03-15 18:08:26;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:08:26;smartcity-traffic;Zone-Rabat-Centre;Trafic : 38 véhicules détectés.
+2026-03-15 18:08:26;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":94} dB
+2026-03-15 18:08:31;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 422,88 ppm
+2026-03-15 18:08:31;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:08:31;smartcity-traffic;Zone-Rabat-Centre;Trafic : 28 véhicules détectés.
+2026-03-15 18:08:31;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":85} dB
+2026-03-15 18:08:36;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 566,42 ppm
+2026-03-15 18:08:36;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:08:36;smartcity-traffic;Zone-Rabat-Centre;Trafic : 44 véhicules détectés.
+2026-03-15 18:08:36;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":82} dB
+2026-03-15 18:08:41;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 575,32 ppm
+2026-03-15 18:08:41;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:08:41;smartcity-traffic;Zone-Rabat-Centre;Trafic : 33 véhicules détectés.
+2026-03-15 18:08:41;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":94} dB
+2026-03-15 18:08:46;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:08:46;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 493,22 ppm
+2026-03-15 18:08:46;smartcity-traffic;Zone-Rabat-Centre;Trafic : 26 véhicules détectés.
+2026-03-15 18:08:46;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":70} dB
+2026-03-15 18:08:51;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 302,25 ppm
+2026-03-15 18:08:51;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:08:51;smartcity-traffic;Zone-Rabat-Centre;Trafic : 27 véhicules détectés.
+2026-03-15 18:08:51;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":71} dB
+2026-03-15 18:08:56;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 519,01 ppm
+2026-03-15 18:08:56;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:08:57;smartcity-traffic;Zone-Rabat-Centre;Trafic : 28 véhicules détectés.
+2026-03-15 18:08:57;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":47} dB
+2026-03-15 18:09:02;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 521,27 ppm
+2026-03-15 18:09:02;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:09:02;smartcity-traffic;Zone-Rabat-Centre;Trafic : 12 véhicules détectés.
+2026-03-15 18:09:02;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":50} dB
+2026-03-15 18:09:07;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:09:07;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 585,86 ppm
+2026-03-15 18:09:07;smartcity-traffic;Zone-Rabat-Centre;Trafic : 45 véhicules détectés.
+2026-03-15 18:09:07;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":58} dB
+2026-03-15 18:09:12;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 403,94 ppm
+2026-03-15 18:09:12;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:09:12;smartcity-traffic;Zone-Rabat-Centre;Trafic : 32 véhicules détectés.
+2026-03-15 18:09:12;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":92} dB
+2026-03-15 18:09:17;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 321,29 ppm
+2026-03-15 18:09:17;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:09:17;smartcity-traffic;Zone-Rabat-Centre;Trafic : 40 véhicules détectés.
+2026-03-15 18:09:17;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":79} dB
+2026-03-15 18:09:22;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:09:22;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 305,53 ppm
+2026-03-15 18:09:22;smartcity-traffic;Zone-Rabat-Centre;Trafic : 11 véhicules détectés.
+2026-03-15 18:09:22;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":93} dB
+2026-03-15 18:09:27;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:09:27;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 560,34 ppm
+2026-03-15 18:09:27;smartcity-traffic;Zone-Rabat-Centre;Trafic : 24 véhicules détectés.
+2026-03-15 18:09:27;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":73} dB
+2026-03-15 18:09:32;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 587,13 ppm
+2026-03-15 18:09:32;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:09:32;smartcity-traffic;Zone-Rabat-Centre;Trafic : 47 véhicules détectés.
+2026-03-15 18:09:32;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":64} dB
+2026-03-15 18:09:37;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:09:37;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 396,89 ppm
+2026-03-15 18:09:37;smartcity-traffic;Zone-Rabat-Centre;Trafic : 25 véhicules détectés.
+2026-03-15 18:09:37;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":85} dB
+2026-03-15 18:09:42;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 368,66 ppm
+2026-03-15 18:09:42;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:09:42;smartcity-traffic;Zone-Rabat-Centre;Trafic : 23 véhicules détectés.
+2026-03-15 18:09:42;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":97} dB
+2026-03-15 18:09:47;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 300,41 ppm
+2026-03-15 18:09:47;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:09:47;smartcity-traffic;Zone-Rabat-Centre;Trafic : 13 véhicules détectés.
+2026-03-15 18:09:47;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":57} dB
+2026-03-15 18:09:52;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 304,52 ppm
+2026-03-15 18:09:52;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:09:52;smartcity-traffic;Zone-Rabat-Centre;Trafic : 43 véhicules détectés.
+2026-03-15 18:09:52;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":57} dB
+2026-03-15 18:09:57;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:09:57;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 509,01 ppm
+2026-03-15 18:09:57;smartcity-traffic;Zone-Rabat-Centre;Trafic : 31 véhicules détectés.
+2026-03-15 18:09:57;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":78} dB
+2026-03-15 18:10:03;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:10:03;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 526,51 ppm
+2026-03-15 18:10:03;smartcity-traffic;Zone-Rabat-Centre;Trafic : 27 véhicules détectés.
+2026-03-15 18:10:03;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":84} dB
+2026-03-15 18:10:08;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 360,62 ppm
+2026-03-15 18:10:08;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:10:08;smartcity-traffic;Zone-Rabat-Centre;Trafic : 33 véhicules détectés.
+2026-03-15 18:10:08;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":70} dB
+2026-03-15 18:10:13;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 414,56 ppm
+2026-03-15 18:10:13;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:10:13;smartcity-traffic;Zone-Rabat-Centre;Trafic : 48 véhicules détectés.
+2026-03-15 18:10:13;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":61} dB
+2026-03-15 18:10:18;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 567,26 ppm
+2026-03-15 18:10:18;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:10:18;smartcity-traffic;Zone-Rabat-Centre;Trafic : 48 véhicules détectés.
+2026-03-15 18:10:18;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":48} dB
+2026-03-15 18:10:23;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 403,87 ppm
+2026-03-15 18:10:23;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:10:23;smartcity-traffic;Zone-Rabat-Centre;Trafic : 16 véhicules détectés.
+2026-03-15 18:10:23;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":55} dB
+2026-03-15 18:10:28;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:10:28;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 445,63 ppm
+2026-03-15 18:10:28;smartcity-traffic;Zone-Rabat-Centre;Trafic : 11 véhicules détectés.
+2026-03-15 18:10:28;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":63} dB
+2026-03-15 18:10:33;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 592,31 ppm
+2026-03-15 18:10:33;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:10:33;smartcity-traffic;Zone-Rabat-Centre;Trafic : 45 véhicules détectés.
+2026-03-15 18:10:33;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":51} dB
+2026-03-15 18:10:38;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 525,41 ppm
+2026-03-15 18:10:38;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:10:38;smartcity-traffic;Zone-Rabat-Centre;Trafic : 28 véhicules détectés.
+2026-03-15 18:10:38;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":60} dB
+2026-03-15 18:10:43;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 447,32 ppm
+2026-03-15 18:10:43;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:10:43;smartcity-traffic;Zone-Rabat-Centre;Trafic : 39 véhicules détectés.
+2026-03-15 18:10:43;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":77} dB
+2026-03-15 18:10:48;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:10:48;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 480,36 ppm
+2026-03-15 18:10:48;smartcity-traffic;Zone-Rabat-Centre;Trafic : 29 véhicules détectés.
+2026-03-15 18:10:48;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":65} dB
+2026-03-15 18:10:53;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 439,02 ppm
+2026-03-15 18:10:53;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:10:53;smartcity-traffic;Zone-Rabat-Centre;Trafic : 43 véhicules détectés.
+2026-03-15 18:10:53;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":54} dB
+2026-03-15 18:10:58;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 317,49 ppm
+2026-03-15 18:10:58;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:10:58;smartcity-traffic;Zone-Rabat-Centre;Trafic : 42 véhicules détectés.
+2026-03-15 18:10:58;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":87} dB
+2026-03-15 18:11:03;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 529,11 ppm
+2026-03-15 18:11:03;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:11:03;smartcity-traffic;Zone-Rabat-Centre;Trafic : 19 véhicules détectés.
+2026-03-15 18:11:03;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":76} dB
+2026-03-15 18:11:08;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 473,09 ppm
+2026-03-15 18:11:08;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:11:08;smartcity-traffic;Zone-Rabat-Centre;Trafic : 37 véhicules détectés.
+2026-03-15 18:11:08;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":46} dB
+2026-03-15 18:11:13;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 323,61 ppm
+2026-03-15 18:11:13;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:11:13;smartcity-traffic;Zone-Rabat-Centre;Trafic : 13 véhicules détectés.
+2026-03-15 18:11:13;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":63} dB
+2026-03-15 18:11:18;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 491,34 ppm
+2026-03-15 18:11:18;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:11:18;smartcity-traffic;Zone-Rabat-Centre;Trafic : 13 véhicules détectés.
+2026-03-15 18:11:18;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":89} dB
+2026-03-15 18:11:24;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 312,86 ppm
+2026-03-15 18:11:24;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:11:24;smartcity-traffic;Zone-Rabat-Centre;Trafic : 23 véhicules détectés.
+2026-03-15 18:11:24;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":74} dB
+2026-03-15 18:11:29;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 465,33 ppm
+2026-03-15 18:11:29;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:11:29;smartcity-traffic;Zone-Rabat-Centre;Trafic : 11 véhicules détectés.
+2026-03-15 18:11:29;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":83} dB
+2026-03-15 18:11:34;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 472,21 ppm
+2026-03-15 18:11:34;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:11:34;smartcity-traffic;Zone-Rabat-Centre;Trafic : 34 véhicules détectés.
+2026-03-15 18:11:34;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":94} dB
+2026-03-15 18:11:39;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 533,14 ppm
+2026-03-15 18:11:39;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:11:39;smartcity-traffic;Zone-Rabat-Centre;Trafic : 23 véhicules détectés.
+2026-03-15 18:11:39;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":99} dB
+2026-03-15 18:11:44;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 324,26 ppm
+2026-03-15 18:11:44;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:11:44;smartcity-traffic;Zone-Rabat-Centre;Trafic : 36 véhicules détectés.
+2026-03-15 18:11:44;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":77} dB
+2026-03-15 18:11:49;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 388,34 ppm
+2026-03-15 18:11:49;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:11:49;smartcity-traffic;Zone-Rabat-Centre;Trafic : 19 véhicules détectés.
+2026-03-15 18:11:50;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":91} dB
+2026-03-15 18:11:55;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 398,99 ppm
+2026-03-15 18:11:55;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:11:55;smartcity-traffic;Zone-Rabat-Centre;Trafic : 20 véhicules détectés.
+2026-03-15 18:11:55;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":53} dB
+2026-03-15 18:12:00;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 564,33 ppm
+2026-03-15 18:12:00;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:12:00;smartcity-traffic;Zone-Rabat-Centre;Trafic : 39 véhicules détectés.
+2026-03-15 18:12:00;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":53} dB
+2026-03-15 18:12:05;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 455,17 ppm
+2026-03-15 18:12:05;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:12:05;smartcity-traffic;Zone-Rabat-Centre;Trafic : 22 véhicules détectés.
+2026-03-15 18:12:05;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":43} dB
+2026-03-15 18:12:10;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 346,20 ppm
+2026-03-15 18:12:10;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:12:10;smartcity-traffic;Zone-Rabat-Centre;Trafic : 19 véhicules détectés.
+2026-03-15 18:12:10;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":72} dB
+2026-03-15 18:12:15;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:12:15;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 418,00 ppm
+2026-03-15 18:12:15;smartcity-traffic;Zone-Rabat-Centre;Trafic : 23 véhicules détectés.
+2026-03-15 18:12:15;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":40} dB
+2026-03-15 18:12:20;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 323,47 ppm
+2026-03-15 18:12:20;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:12:20;smartcity-traffic;Zone-Rabat-Centre;Trafic : 43 véhicules détectés.
+2026-03-15 18:12:20;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":56} dB
+2026-03-15 18:12:25;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 483,69 ppm
+2026-03-15 18:12:25;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:12:25;smartcity-traffic;Zone-Rabat-Centre;Trafic : 38 véhicules détectés.
+2026-03-15 18:12:25;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":43} dB
+2026-03-15 18:12:30;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 323,08 ppm
+2026-03-15 18:12:30;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:12:30;smartcity-traffic;Zone-Rabat-Centre;Trafic : 36 véhicules détectés.
+2026-03-15 18:12:30;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":58} dB
+2026-03-15 18:12:35;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 593,01 ppm
+2026-03-15 18:12:35;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:12:35;smartcity-traffic;Zone-Rabat-Centre;Trafic : 17 véhicules détectés.
+2026-03-15 18:12:35;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":65} dB
+2026-03-15 18:12:40;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 346,65 ppm
+2026-03-15 18:12:40;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:12:40;smartcity-traffic;Zone-Rabat-Centre;Trafic : 43 véhicules détectés.
+2026-03-15 18:12:40;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":76} dB
+2026-03-15 18:12:45;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 400,97 ppm
+2026-03-15 18:12:45;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:12:45;smartcity-traffic;Zone-Rabat-Centre;Trafic : 12 véhicules détectés.
+2026-03-15 18:12:45;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":97} dB
+2026-03-15 18:12:50;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 451,36 ppm
+2026-03-15 18:12:50;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:12:50;smartcity-traffic;Zone-Rabat-Centre;Trafic : 12 véhicules détectés.
+2026-03-15 18:12:50;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":75} dB
+2026-03-15 18:12:55;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 491,64 ppm
+2026-03-15 18:12:55;smartcity-traffic;Zone-Rabat-Centre;Trafic : 22 véhicules détectés.
+2026-03-15 18:12:55;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:12:55;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":81} dB
+2026-03-15 18:13:01;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:13:01;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 309,41 ppm
+2026-03-15 18:13:01;smartcity-traffic;Zone-Rabat-Centre;Trafic : 42 véhicules détectés.
+2026-03-15 18:13:01;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":52} dB
+2026-03-15 18:13:06;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 553,32 ppm
+2026-03-15 18:13:06;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:13:06;smartcity-traffic;Zone-Rabat-Centre;Trafic : 11 véhicules détectés.
+2026-03-15 18:13:06;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":96} dB
+2026-03-15 18:13:11;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 569,91 ppm
+2026-03-15 18:13:11;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:13:11;smartcity-traffic;Zone-Rabat-Centre;Trafic : 45 véhicules détectés.
+2026-03-15 18:13:11;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":54} dB
+2026-03-15 18:13:16;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:13:16;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 539,26 ppm
+2026-03-15 18:13:16;smartcity-traffic;Zone-Rabat-Centre;Trafic : 21 véhicules détectés.
+2026-03-15 18:13:16;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":70} dB
+2026-03-15 18:13:21;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 318,79 ppm
+2026-03-15 18:13:21;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:13:21;smartcity-traffic;Zone-Rabat-Centre;Trafic : 45 véhicules détectés.
+2026-03-15 18:13:21;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":61} dB
+2026-03-15 18:13:26;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:13:26;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 373,91 ppm
+2026-03-15 18:13:26;smartcity-traffic;Zone-Rabat-Centre;Trafic : 48 véhicules détectés.
+2026-03-15 18:13:26;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":54} dB
+2026-03-15 18:13:31;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 447,23 ppm
+2026-03-15 18:13:31;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:13:31;smartcity-traffic;Zone-Rabat-Centre;Trafic : 12 véhicules détectés.
+2026-03-15 18:13:31;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":78} dB
+2026-03-15 18:13:36;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 380,37 ppm
+2026-03-15 18:13:36;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:13:36;smartcity-traffic;Zone-Rabat-Centre;Trafic : 15 véhicules détectés.
+2026-03-15 18:13:36;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":93} dB
+2026-03-15 18:13:41;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 354,15 ppm
+2026-03-15 18:13:41;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:13:41;smartcity-traffic;Zone-Rabat-Centre;Trafic : 37 véhicules détectés.
+2026-03-15 18:13:41;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":68} dB
+2026-03-15 18:13:46;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 405,62 ppm
+2026-03-15 18:13:46;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:13:46;smartcity-traffic;Zone-Rabat-Centre;Trafic : 44 véhicules détectés.
+2026-03-15 18:13:46;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":83} dB
+2026-03-15 18:13:51;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:13:51;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 312,70 ppm
+2026-03-15 18:13:51;smartcity-traffic;Zone-Rabat-Centre;Trafic : 13 véhicules détectés.
+2026-03-15 18:13:51;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":49} dB
+2026-03-15 18:13:56;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 324,87 ppm
+2026-03-15 18:13:56;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:13:56;smartcity-traffic;Zone-Rabat-Centre;Trafic : 30 véhicules détectés.
+2026-03-15 18:13:57;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":42} dB
+2026-03-15 18:14:02;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 496,57 ppm
+2026-03-15 18:14:02;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:14:02;smartcity-traffic;Zone-Rabat-Centre;Trafic : 16 véhicules détectés.
+2026-03-15 18:14:02;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":59} dB
+2026-03-15 18:14:07;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 539,49 ppm
+2026-03-15 18:14:07;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:14:07;smartcity-traffic;Zone-Rabat-Centre;Trafic : 42 véhicules détectés.
+2026-03-15 18:14:07;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":46} dB
+2026-03-15 18:14:12;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 500,12 ppm
+2026-03-15 18:14:12;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:14:12;smartcity-traffic;Zone-Rabat-Centre;Trafic : 12 véhicules détectés.
+2026-03-15 18:14:12;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":90} dB
+2026-03-15 18:14:17;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 477,64 ppm
+2026-03-15 18:14:17;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:14:17;smartcity-traffic;Zone-Rabat-Centre;Trafic : 48 véhicules détectés.
+2026-03-15 18:14:17;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":44} dB
+2026-03-15 18:14:22;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 376,20 ppm
+2026-03-15 18:14:22;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:14:22;smartcity-traffic;Zone-Rabat-Centre;Trafic : 32 véhicules détectés.
+2026-03-15 18:14:22;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":72} dB
+2026-03-15 18:14:27;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 436,47 ppm
+2026-03-15 18:14:27;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:14:27;smartcity-traffic;Zone-Rabat-Centre;Trafic : 45 véhicules détectés.
+2026-03-15 18:14:27;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":52} dB
+2026-03-15 18:14:32;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 588,11 ppm
+2026-03-15 18:14:32;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:14:32;smartcity-traffic;Zone-Rabat-Centre;Trafic : 44 véhicules détectés.
+2026-03-15 18:14:32;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":75} dB
+2026-03-15 18:14:37;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 493,08 ppm
+2026-03-15 18:14:37;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:14:37;smartcity-traffic;Zone-Rabat-Centre;Trafic : 44 véhicules détectés.
+2026-03-15 18:14:37;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":43} dB
+2026-03-15 18:14:42;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 454,17 ppm
+2026-03-15 18:14:42;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:14:42;smartcity-traffic;Zone-Rabat-Centre;Trafic : 27 véhicules détectés.
+2026-03-15 18:14:42;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":86} dB
+2026-03-15 18:14:47;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 333,47 ppm
+2026-03-15 18:14:47;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:14:47;smartcity-traffic;Zone-Rabat-Centre;Trafic : 35 véhicules détectés.
+2026-03-15 18:14:47;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":74} dB
+2026-03-15 18:14:52;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 555,22 ppm
+2026-03-15 18:14:52;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:14:52;smartcity-traffic;Zone-Rabat-Centre;Trafic : 28 véhicules détectés.
+2026-03-15 18:14:52;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":69} dB
+2026-03-15 18:14:57;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 448,93 ppm
+2026-03-15 18:14:57;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:14:57;smartcity-traffic;Zone-Rabat-Centre;Trafic : 43 véhicules détectés.
+2026-03-15 18:14:57;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":89} dB
+2026-03-15 18:15:02;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 474,66 ppm
+2026-03-15 18:15:02;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:15:02;smartcity-traffic;Zone-Rabat-Centre;Trafic : 42 véhicules détectés.
+2026-03-15 18:15:02;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":81} dB
+2026-03-15 18:15:07;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 562,83 ppm
+2026-03-15 18:15:07;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:15:07;smartcity-traffic;Zone-Rabat-Centre;Trafic : 46 véhicules détectés.
+2026-03-15 18:15:07;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":55} dB
+2026-03-15 18:15:12;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 329,11 ppm
+2026-03-15 18:15:12;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:15:12;smartcity-traffic;Zone-Rabat-Centre;Trafic : 38 véhicules détectés.
+2026-03-15 18:15:12;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":72} dB
+2026-03-15 18:15:17;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 579,34 ppm
+2026-03-15 18:15:17;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:15:17;smartcity-traffic;Zone-Rabat-Centre;Trafic : 24 véhicules détectés.
+2026-03-15 18:15:17;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":79} dB
+2026-03-15 18:15:22;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 482,43 ppm
+2026-03-15 18:15:22;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:15:22;smartcity-traffic;Zone-Rabat-Centre;Trafic : 33 véhicules détectés.
+2026-03-15 18:15:22;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":95} dB
+2026-03-15 18:15:28;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 368,09 ppm
+2026-03-15 18:15:28;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:15:28;smartcity-traffic;Zone-Rabat-Centre;Trafic : 11 véhicules détectés.
+2026-03-15 18:15:28;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":97} dB
+2026-03-15 18:15:33;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 308,68 ppm
+2026-03-15 18:15:33;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:15:33;smartcity-traffic;Zone-Rabat-Centre;Trafic : 27 véhicules détectés.
+2026-03-15 18:15:33;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":72} dB
+2026-03-15 18:15:38;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 486,14 ppm
+2026-03-15 18:15:38;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:15:38;smartcity-traffic;Zone-Rabat-Centre;Trafic : 40 véhicules détectés.
+2026-03-15 18:15:38;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":48} dB
+2026-03-15 18:15:43;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:15:43;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 596,30 ppm
+2026-03-15 18:15:43;smartcity-traffic;Zone-Rabat-Centre;Trafic : 29 véhicules détectés.
+2026-03-15 18:15:43;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":63} dB
+2026-03-15 18:15:48;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 342,28 ppm
+2026-03-15 18:15:48;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:15:48;smartcity-traffic;Zone-Rabat-Centre;Trafic : 34 véhicules détectés.
+2026-03-15 18:15:48;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":45} dB
+2026-03-15 18:15:53;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 562,84 ppm
+2026-03-15 18:15:53;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:15:53;smartcity-traffic;Zone-Rabat-Centre;Trafic : 45 véhicules détectés.
+2026-03-15 18:15:53;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":94} dB
+2026-03-15 18:15:58;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 583,36 ppm
+2026-03-15 18:15:58;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:15:58;smartcity-traffic;Zone-Rabat-Centre;Trafic : 28 véhicules détectés.
+2026-03-15 18:15:58;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":84} dB
+2026-03-15 18:16:03;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 521,66 ppm
+2026-03-15 18:16:03;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:16:03;smartcity-traffic;Zone-Rabat-Centre;Trafic : 46 véhicules détectés.
+2026-03-15 18:16:03;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":98} dB
+2026-03-15 18:16:08;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 378,18 ppm
+2026-03-15 18:16:08;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:16:08;smartcity-traffic;Zone-Rabat-Centre;Trafic : 38 véhicules détectés.
+2026-03-15 18:16:08;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":79} dB
+2026-03-15 18:16:13;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 424,88 ppm
+2026-03-15 18:16:13;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:16:13;smartcity-traffic;Zone-Rabat-Centre;Trafic : 31 véhicules détectés.
+2026-03-15 18:16:13;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":87} dB
+2026-03-15 18:16:18;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 333,66 ppm
+2026-03-15 18:16:18;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:16:18;smartcity-traffic;Zone-Rabat-Centre;Trafic : 17 véhicules détectés.
+2026-03-15 18:16:18;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":66} dB
+2026-03-15 18:16:23;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 490,32 ppm
+2026-03-15 18:16:23;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:16:23;smartcity-traffic;Zone-Rabat-Centre;Trafic : 44 véhicules détectés.
+2026-03-15 18:16:23;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":60} dB
+2026-03-15 18:16:28;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 307,12 ppm
+2026-03-15 18:16:28;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:16:28;smartcity-traffic;Zone-Rabat-Centre;Trafic : 35 véhicules détectés.
+2026-03-15 18:16:28;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":84} dB
+2026-03-15 18:16:33;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 437,57 ppm
+2026-03-15 18:16:33;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:16:33;smartcity-traffic;Zone-Rabat-Centre;Trafic : 16 véhicules détectés.
+2026-03-15 18:16:33;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":68} dB
+2026-03-15 18:16:38;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 571,93 ppm
+2026-03-15 18:16:38;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:16:38;smartcity-traffic;Zone-Rabat-Centre;Trafic : 35 véhicules détectés.
+2026-03-15 18:16:38;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":94} dB
+2026-03-15 18:16:43;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 343,97 ppm
+2026-03-15 18:16:43;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:16:43;smartcity-traffic;Zone-Rabat-Centre;Trafic : 38 véhicules détectés.
+2026-03-15 18:16:43;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":55} dB
+2026-03-15 18:16:48;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 356,53 ppm
+2026-03-15 18:16:48;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:16:48;smartcity-traffic;Zone-Rabat-Centre;Trafic : 25 véhicules détectés.
+2026-03-15 18:16:48;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":64} dB
+2026-03-15 18:16:53;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:16:53;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 509,40 ppm
+2026-03-15 18:16:53;smartcity-traffic;Zone-Rabat-Centre;Trafic : 20 véhicules détectés.
+2026-03-15 18:16:53;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":47} dB
+2026-03-15 18:16:58;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 446,72 ppm
+2026-03-15 18:16:58;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:16:58;smartcity-traffic;Zone-Rabat-Centre;Trafic : 35 véhicules détectés.
+2026-03-15 18:16:58;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":60} dB
+2026-03-15 18:17:03;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 361,37 ppm
+2026-03-15 18:17:03;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:17:04;smartcity-traffic;Zone-Rabat-Centre;Trafic : 31 véhicules détectés.
+2026-03-15 18:17:04;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":56} dB
+2026-03-15 18:17:09;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 418,51 ppm
+2026-03-15 18:17:09;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:17:09;smartcity-traffic;Zone-Rabat-Centre;Trafic : 18 véhicules détectés.
+2026-03-15 18:17:09;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":51} dB
+2026-03-15 18:17:14;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 509,93 ppm
+2026-03-15 18:17:14;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:17:14;smartcity-traffic;Zone-Rabat-Centre;Trafic : 40 véhicules détectés.
+2026-03-15 18:17:14;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":61} dB
+2026-03-15 18:17:19;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 386,36 ppm
+2026-03-15 18:17:19;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:17:19;smartcity-traffic;Zone-Rabat-Centre;Trafic : 27 véhicules détectés.
+2026-03-15 18:17:19;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":93} dB
+2026-03-15 18:17:24;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 356,79 ppm
+2026-03-15 18:17:24;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:17:24;smartcity-traffic;Zone-Rabat-Centre;Trafic : 39 véhicules détectés.
+2026-03-15 18:17:24;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":43} dB
+2026-03-15 18:17:29;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 435,86 ppm
+2026-03-15 18:17:29;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:17:29;smartcity-traffic;Zone-Rabat-Centre;Trafic : 44 véhicules détectés.
+2026-03-15 18:17:29;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":74} dB
+2026-03-15 18:17:34;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 435,24 ppm
+2026-03-15 18:17:34;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:17:34;smartcity-traffic;Zone-Rabat-Centre;Trafic : 34 véhicules détectés.
+2026-03-15 18:17:34;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":70} dB
+2026-03-15 18:17:39;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 310,64 ppm
+2026-03-15 18:17:39;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:17:39;smartcity-traffic;Zone-Rabat-Centre;Trafic : 14 véhicules détectés.
+2026-03-15 18:17:39;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":65} dB
+2026-03-15 18:17:44;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 442,05 ppm
+2026-03-15 18:17:44;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:17:44;smartcity-traffic;Zone-Rabat-Centre;Trafic : 26 véhicules détectés.
+2026-03-15 18:17:44;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":44} dB
+2026-03-15 18:17:49;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 516,82 ppm
+2026-03-15 18:17:49;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:17:49;smartcity-traffic;Zone-Rabat-Centre;Trafic : 41 véhicules détectés.
+2026-03-15 18:17:49;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":79} dB
+2026-03-15 18:17:54;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 365,48 ppm
+2026-03-15 18:17:54;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:17:54;smartcity-traffic;Zone-Rabat-Centre;Trafic : 45 véhicules détectés.
+2026-03-15 18:17:54;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":75} dB
+2026-03-15 18:18:00;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 379,71 ppm
+2026-03-15 18:18:00;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:18:00;smartcity-traffic;Zone-Rabat-Centre;Trafic : 19 véhicules détectés.
+2026-03-15 18:18:00;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":50} dB
+2026-03-15 18:18:05;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 548,64 ppm
+2026-03-15 18:18:05;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:18:05;smartcity-traffic;Zone-Rabat-Centre;Trafic : 11 véhicules détectés.
+2026-03-15 18:18:05;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":92} dB
+2026-03-15 18:18:10;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 368,85 ppm
+2026-03-15 18:18:10;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:18:10;smartcity-traffic;Zone-Rabat-Centre;Trafic : 10 véhicules détectés.
+2026-03-15 18:18:10;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":42} dB
+2026-03-15 18:18:15;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 521,62 ppm
+2026-03-15 18:18:15;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:18:15;smartcity-traffic;Zone-Rabat-Centre;Trafic : 30 véhicules détectés.
+2026-03-15 18:18:15;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":85} dB
+2026-03-15 18:18:20;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 406,50 ppm
+2026-03-15 18:18:20;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:18:20;smartcity-traffic;Zone-Rabat-Centre;Trafic : 38 véhicules détectés.
+2026-03-15 18:18:20;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":45} dB
+2026-03-15 18:18:25;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 327,04 ppm
+2026-03-15 18:18:25;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:18:25;smartcity-traffic;Zone-Rabat-Centre;Trafic : 47 véhicules détectés.
+2026-03-15 18:18:25;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":55} dB
+2026-03-15 18:18:30;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 351,80 ppm
+2026-03-15 18:18:30;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:18:30;smartcity-traffic;Zone-Rabat-Centre;Trafic : 15 véhicules détectés.
+2026-03-15 18:18:30;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":69} dB
+2026-03-15 18:18:35;smartcity-traffic;Zone-Rabat-Centre;Trafic : 12 véhicules détectés.
+2026-03-15 18:18:35;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":69} dB
+2026-03-15 18:18:35;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:18:35;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 464,51 ppm
+2026-03-15 18:18:40;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 427,19 ppm
+2026-03-15 18:18:40;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:18:41;smartcity-traffic;Zone-Rabat-Centre;Trafic : 49 véhicules détectés.
+2026-03-15 18:18:41;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":55} dB
+2026-03-15 18:18:46;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 474,41 ppm
+2026-03-15 18:18:46;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:18:46;smartcity-traffic;Zone-Rabat-Centre;Trafic : 15 véhicules détectés.
+2026-03-15 18:18:46;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":84} dB
+2026-03-15 18:18:51;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:18:51;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 437,37 ppm
+2026-03-15 18:18:51;smartcity-traffic;Zone-Rabat-Centre;Trafic : 32 véhicules détectés.
+2026-03-15 18:18:51;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":82} dB
+2026-03-15 18:18:56;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:18:56;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 514,65 ppm
+2026-03-15 18:18:56;smartcity-traffic;Zone-Rabat-Centre;Trafic : 45 véhicules détectés.
+2026-03-15 18:18:56;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":74} dB
+2026-03-15 18:19:01;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 364,91 ppm
+2026-03-15 18:19:01;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:19:01;smartcity-traffic;Zone-Rabat-Centre;Trafic : 38 véhicules détectés.
+2026-03-15 18:19:01;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":53} dB
+2026-03-15 18:19:06;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 446,89 ppm
+2026-03-15 18:19:06;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:19:06;smartcity-traffic;Zone-Rabat-Centre;Trafic : 11 véhicules détectés.
+2026-03-15 18:19:06;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":59} dB
+2026-03-15 18:19:11;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 522,19 ppm
+2026-03-15 18:19:11;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:19:11;smartcity-traffic;Zone-Rabat-Centre;Trafic : 12 véhicules détectés.
+2026-03-15 18:19:11;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":92} dB
+2026-03-15 18:19:17;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 491,55 ppm
+2026-03-15 18:19:18;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:19:18;smartcity-traffic;Zone-Rabat-Centre;Trafic : 43 véhicules détectés.
+2026-03-15 18:19:18;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":54} dB
+2026-03-15 18:19:23;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 353,42 ppm
+2026-03-15 18:19:23;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:19:23;smartcity-traffic;Zone-Rabat-Centre;Trafic : 10 véhicules détectés.
+2026-03-15 18:19:23;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":50} dB
+2026-03-15 18:19:28;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 502,59 ppm
+2026-03-15 18:19:28;smartcity-traffic;Zone-Rabat-Centre;Trafic : 27 véhicules détectés.
+2026-03-15 18:19:28;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:19:28;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":95} dB
+2026-03-15 18:19:33;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 533,37 ppm
+2026-03-15 18:19:33;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:19:33;smartcity-traffic;Zone-Rabat-Centre;Trafic : 17 véhicules détectés.
+2026-03-15 18:19:33;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":64} dB
+2026-03-15 18:19:38;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 516,87 ppm
+2026-03-15 18:19:38;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:19:38;smartcity-traffic;Zone-Rabat-Centre;Trafic : 17 véhicules détectés.
+2026-03-15 18:19:38;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":81} dB
+2026-03-15 18:19:43;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:19:43;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 509,11 ppm
+2026-03-15 18:19:44;smartcity-traffic;Zone-Rabat-Centre;Trafic : 29 véhicules détectés.
+2026-03-15 18:19:44;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":61} dB
+2026-03-15 18:19:49;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 388,14 ppm
+2026-03-15 18:19:49;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:19:49;smartcity-traffic;Zone-Rabat-Centre;Trafic : 33 véhicules détectés.
+2026-03-15 18:19:49;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":79} dB
+2026-03-15 18:19:54;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 475,84 ppm
+2026-03-15 18:19:54;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:19:54;smartcity-traffic;Zone-Rabat-Centre;Trafic : 13 véhicules détectés.
+2026-03-15 18:19:54;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":48} dB
+2026-03-15 18:19:59;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 485,15 ppm
+2026-03-15 18:19:59;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:19:59;smartcity-traffic;Zone-Rabat-Centre;Trafic : 23 véhicules détectés.
+2026-03-15 18:19:59;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":73} dB
+2026-03-15 18:20:04;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 391,17 ppm
+2026-03-15 18:20:04;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:20:04;smartcity-traffic;Zone-Rabat-Centre;Trafic : 24 véhicules détectés.
+2026-03-15 18:20:04;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":58} dB
+2026-03-15 18:20:09;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 463,85 ppm
+2026-03-15 18:20:09;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:20:09;smartcity-traffic;Zone-Rabat-Centre;Trafic : 16 véhicules détectés.
+2026-03-15 18:20:09;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":82} dB
+2026-03-15 18:20:16;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:20:16;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 335,77 ppm
+2026-03-15 18:20:16;smartcity-traffic;Zone-Rabat-Centre;Trafic : 30 véhicules détectés.
+2026-03-15 18:20:16;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":89} dB
+2026-03-15 18:20:21;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 447,67 ppm
+2026-03-15 18:20:21;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:20:21;smartcity-traffic;Zone-Rabat-Centre;Trafic : 35 véhicules détectés.
+2026-03-15 18:20:21;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":64} dB
+2026-03-15 18:20:26;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:20:26;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 427,33 ppm
+2026-03-15 18:20:26;smartcity-traffic;Zone-Rabat-Centre;Trafic : 21 véhicules détectés.
+2026-03-15 18:20:26;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":78} dB
+2026-03-15 18:20:31;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 386,10 ppm
+2026-03-15 18:20:31;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:20:31;smartcity-traffic;Zone-Rabat-Centre;Trafic : 32 véhicules détectés.
+2026-03-15 18:20:31;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":96} dB
+2026-03-15 18:20:36;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 305,19 ppm
+2026-03-15 18:20:36;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:20:36;smartcity-traffic;Zone-Rabat-Centre;Trafic : 31 véhicules détectés.
+2026-03-15 18:20:36;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":45} dB
+2026-03-15 18:20:41;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 494,56 ppm
+2026-03-15 18:20:41;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:20:41;smartcity-traffic;Zone-Rabat-Centre;Trafic : 17 véhicules détectés.
+2026-03-15 18:20:41;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":98} dB
+2026-03-15 18:20:46;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 425,28 ppm
+2026-03-15 18:20:46;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:20:46;smartcity-traffic;Zone-Rabat-Centre;Trafic : 39 véhicules détectés.
+2026-03-15 18:20:47;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":75} dB
+2026-03-15 18:20:52;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 523,84 ppm
+2026-03-15 18:20:52;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:20:52;smartcity-traffic;Zone-Rabat-Centre;Trafic : 44 véhicules détectés.
+2026-03-15 18:20:52;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":46} dB
+2026-03-15 18:20:57;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 522,80 ppm
+2026-03-15 18:20:57;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:20:57;smartcity-traffic;Zone-Rabat-Centre;Trafic : 49 véhicules détectés.
+2026-03-15 18:20:57;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":65} dB
+2026-03-15 18:21:02;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 385,10 ppm
+2026-03-15 18:21:02;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:21:02;smartcity-traffic;Zone-Rabat-Centre;Trafic : 41 véhicules détectés.
+2026-03-15 18:21:02;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":97} dB
+2026-03-15 18:21:07;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 415,05 ppm
+2026-03-15 18:21:07;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:21:07;smartcity-traffic;Zone-Rabat-Centre;Trafic : 40 véhicules détectés.
+2026-03-15 18:21:07;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":98} dB
+2026-03-15 18:21:12;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 406,73 ppm
+2026-03-15 18:21:12;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:21:12;smartcity-traffic;Zone-Rabat-Centre;Trafic : 16 véhicules détectés.
+2026-03-15 18:21:12;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":50} dB
+2026-03-15 18:21:17;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 372,65 ppm
+2026-03-15 18:21:17;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:21:17;smartcity-traffic;Zone-Rabat-Centre;Trafic : 17 véhicules détectés.
+2026-03-15 18:21:17;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":66} dB
+2026-03-15 18:21:22;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 558,49 ppm
+2026-03-15 18:21:22;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:21:22;smartcity-traffic;Zone-Rabat-Centre;Trafic : 19 véhicules détectés.
+2026-03-15 18:21:22;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":95} dB
+2026-03-15 18:21:27;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 493,07 ppm
+2026-03-15 18:21:27;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:21:27;smartcity-traffic;Zone-Rabat-Centre;Trafic : 34 véhicules détectés.
+2026-03-15 18:21:27;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":67} dB
+2026-03-15 18:21:32;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 594,49 ppm
+2026-03-15 18:21:32;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:21:32;smartcity-traffic;Zone-Rabat-Centre;Trafic : 45 véhicules détectés.
+2026-03-15 18:21:32;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":45} dB
+2026-03-15 18:21:37;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 506,11 ppm
+2026-03-15 18:21:37;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:21:37;smartcity-traffic;Zone-Rabat-Centre;Trafic : 41 véhicules détectés.
+2026-03-15 18:21:37;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":46} dB
+2026-03-15 18:21:43;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:21:43;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 506,76 ppm
+2026-03-15 18:21:43;smartcity-traffic;Zone-Rabat-Centre;Trafic : 42 véhicules détectés.
+2026-03-15 18:21:43;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":48} dB
+2026-03-15 18:21:48;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 502,09 ppm
+2026-03-15 18:21:48;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:21:48;smartcity-traffic;Zone-Rabat-Centre;Trafic : 41 véhicules détectés.
+2026-03-15 18:21:48;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":66} dB
+2026-03-15 18:21:53;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 392,79 ppm
+2026-03-15 18:21:53;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:21:53;smartcity-traffic;Zone-Rabat-Centre;Trafic : 25 véhicules détectés.
+2026-03-15 18:21:53;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":89} dB
+2026-03-15 18:21:58;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 419,21 ppm
+2026-03-15 18:21:58;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:21:58;smartcity-traffic;Zone-Rabat-Centre;Trafic : 48 véhicules détectés.
+2026-03-15 18:21:58;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":48} dB
+2026-03-15 18:22:03;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 504,92 ppm
+2026-03-15 18:22:03;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:22:03;smartcity-traffic;Zone-Rabat-Centre;Trafic : 36 véhicules détectés.
+2026-03-15 18:22:03;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":41} dB
+2026-03-15 18:22:08;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 325,11 ppm
+2026-03-15 18:22:08;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:22:08;smartcity-traffic;Zone-Rabat-Centre;Trafic : 22 véhicules détectés.
+2026-03-15 18:22:08;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":86} dB
+2026-03-15 18:22:13;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 548,68 ppm
+2026-03-15 18:22:13;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:22:13;smartcity-traffic;Zone-Rabat-Centre;Trafic : 32 véhicules détectés.
+2026-03-15 18:22:13;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":96} dB
+2026-03-15 18:22:18;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:22:18;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 344,32 ppm
+2026-03-15 18:22:18;smartcity-traffic;Zone-Rabat-Centre;Trafic : 18 véhicules détectés.
+2026-03-15 18:22:18;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":93} dB
+2026-03-15 18:22:23;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 473,21 ppm
+2026-03-15 18:22:23;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:22:23;smartcity-traffic;Zone-Rabat-Centre;Trafic : 22 véhicules détectés.
+2026-03-15 18:22:23;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":89} dB
+2026-03-15 18:22:28;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 530,89 ppm
+2026-03-15 18:22:28;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:22:28;smartcity-traffic;Zone-Rabat-Centre;Trafic : 40 véhicules détectés.
+2026-03-15 18:22:28;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":48} dB
+2026-03-15 18:22:33;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:22:33;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 563,32 ppm
+2026-03-15 18:22:33;smartcity-traffic;Zone-Rabat-Centre;Trafic : 24 véhicules détectés.
+2026-03-15 18:22:33;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":54} dB
+2026-03-15 18:22:38;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 435,70 ppm
+2026-03-15 18:22:38;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:22:38;smartcity-traffic;Zone-Rabat-Centre;Trafic : 31 véhicules détectés.
+2026-03-15 18:22:38;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":70} dB
+2026-03-15 18:22:43;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 498,00 ppm
+2026-03-15 18:22:43;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:22:44;smartcity-traffic;Zone-Rabat-Centre;Trafic : 39 véhicules détectés.
+2026-03-15 18:22:44;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":84} dB
+2026-03-15 18:22:49;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:22:49;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 346,48 ppm
+2026-03-15 18:22:49;smartcity-traffic;Zone-Rabat-Centre;Trafic : 26 véhicules détectés.
+2026-03-15 18:22:49;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":66} dB
+2026-03-15 18:22:54;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 511,18 ppm
+2026-03-15 18:22:54;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:22:54;smartcity-traffic;Zone-Rabat-Centre;Trafic : 21 véhicules détectés.
+2026-03-15 18:22:54;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":91} dB
+2026-03-15 18:23:00;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 534,91 ppm
+2026-03-15 18:23:00;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:23:00;smartcity-traffic;Zone-Rabat-Centre;Trafic : 23 véhicules détectés.
+2026-03-15 18:23:00;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":80} dB
+2026-03-15 18:23:05;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 584,09 ppm
+2026-03-15 18:23:05;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:23:05;smartcity-traffic;Zone-Rabat-Centre;Trafic : 11 véhicules détectés.
+2026-03-15 18:23:05;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":97} dB
+2026-03-15 18:23:10;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 575,44 ppm
+2026-03-15 18:23:10;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:23:10;smartcity-traffic;Zone-Rabat-Centre;Trafic : 24 véhicules détectés.
+2026-03-15 18:23:10;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":41} dB
+2026-03-15 18:23:15;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 319,50 ppm
+2026-03-15 18:23:15;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:23:15;smartcity-traffic;Zone-Rabat-Centre;Trafic : 39 véhicules détectés.
+2026-03-15 18:23:15;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":43} dB
+2026-03-15 18:23:21;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 561,12 ppm
+2026-03-15 18:23:21;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:23:21;smartcity-traffic;Zone-Rabat-Centre;Trafic : 21 véhicules détectés.
+2026-03-15 18:23:21;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":59} dB
+2026-03-15 18:23:26;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 388,87 ppm
+2026-03-15 18:23:26;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:23:26;smartcity-traffic;Zone-Rabat-Centre;Trafic : 15 véhicules détectés.
+2026-03-15 18:23:26;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":97} dB
+2026-03-15 18:23:31;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:23:31;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 548,18 ppm
+2026-03-15 18:23:31;smartcity-traffic;Zone-Rabat-Centre;Trafic : 13 véhicules détectés.
+2026-03-15 18:23:31;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":69} dB
+2026-03-15 18:23:36;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:23:36;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 567,42 ppm
+2026-03-15 18:23:36;smartcity-traffic;Zone-Rabat-Centre;Trafic : 19 véhicules détectés.
+2026-03-15 18:23:36;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":64} dB
+2026-03-15 18:23:41;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 416,64 ppm
+2026-03-15 18:23:41;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:23:41;smartcity-traffic;Zone-Rabat-Centre;Trafic : 42 véhicules détectés.
+2026-03-15 18:23:41;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":47} dB
+2026-03-15 18:23:46;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:23:46;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 315,61 ppm
+2026-03-15 18:23:46;smartcity-traffic;Zone-Rabat-Centre;Trafic : 40 véhicules détectés.
+2026-03-15 18:23:46;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":68} dB
+2026-03-15 18:23:51;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 400,26 ppm
+2026-03-15 18:23:51;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:23:51;smartcity-traffic;Zone-Rabat-Centre;Trafic : 48 véhicules détectés.
+2026-03-15 18:23:51;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":66} dB
+2026-03-15 18:23:56;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 553,51 ppm
+2026-03-15 18:23:56;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:23:56;smartcity-traffic;Zone-Rabat-Centre;Trafic : 17 véhicules détectés.
+2026-03-15 18:23:56;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":63} dB
+2026-03-15 18:24:01;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 373,93 ppm
+2026-03-15 18:24:01;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:24:01;smartcity-traffic;Zone-Rabat-Centre;Trafic : 18 véhicules détectés.
+2026-03-15 18:24:01;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":71} dB
+2026-03-15 18:24:06;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 394,05 ppm
+2026-03-15 18:24:06;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:24:06;smartcity-traffic;Zone-Rabat-Centre;Trafic : 42 véhicules détectés.
+2026-03-15 18:24:06;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":48} dB
+2026-03-15 18:24:11;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 452,41 ppm
+2026-03-15 18:24:11;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:24:11;smartcity-traffic;Zone-Rabat-Centre;Trafic : 40 véhicules détectés.
+2026-03-15 18:24:11;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":40} dB
+2026-03-15 18:24:16;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 411,81 ppm
+2026-03-15 18:24:16;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:24:16;smartcity-traffic;Zone-Rabat-Centre;Trafic : 40 véhicules détectés.
+2026-03-15 18:24:16;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":87} dB
+2026-03-15 18:24:21;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 597,44 ppm
+2026-03-15 18:24:21;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:24:21;smartcity-traffic;Zone-Rabat-Centre;Trafic : 14 véhicules détectés.
+2026-03-15 18:24:21;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":50} dB
+2026-03-15 18:24:26;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 413,13 ppm
+2026-03-15 18:24:26;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:24:26;smartcity-traffic;Zone-Rabat-Centre;Trafic : 13 véhicules détectés.
+2026-03-15 18:24:26;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":47} dB
+2026-03-15 18:24:31;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 484,62 ppm
+2026-03-15 18:24:31;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:24:31;smartcity-traffic;Zone-Rabat-Centre;Trafic : 28 véhicules détectés.
+2026-03-15 18:24:31;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":86} dB
+2026-03-15 18:24:36;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:24:36;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 553,62 ppm
+2026-03-15 18:24:36;smartcity-traffic;Zone-Rabat-Centre;Trafic : 25 véhicules détectés.
+2026-03-15 18:24:36;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":45} dB
+2026-03-15 18:24:41;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 443,50 ppm
+2026-03-15 18:24:41;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:24:42;smartcity-traffic;Zone-Rabat-Centre;Trafic : 19 véhicules détectés.
+2026-03-15 18:24:42;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":62} dB
+2026-03-15 18:24:47;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 507,82 ppm
+2026-03-15 18:24:47;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:24:47;smartcity-traffic;Zone-Rabat-Centre;Trafic : 23 véhicules détectés.
+2026-03-15 18:24:47;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":63} dB
+2026-03-15 18:24:52;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:24:52;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 305,58 ppm
+2026-03-15 18:24:52;smartcity-traffic;Zone-Rabat-Centre;Trafic : 41 véhicules détectés.
+2026-03-15 18:24:52;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":66} dB
+2026-03-15 18:24:57;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 523,17 ppm
+2026-03-15 18:24:57;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:24:57;smartcity-traffic;Zone-Rabat-Centre;Trafic : 15 véhicules détectés.
+2026-03-15 18:24:57;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":82} dB
+2026-03-15 18:25:02;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 539,66 ppm
+2026-03-15 18:25:02;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:25:02;smartcity-traffic;Zone-Rabat-Centre;Trafic : 34 véhicules détectés.
+2026-03-15 18:25:02;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":79} dB
+2026-03-15 18:25:07;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 413,10 ppm
+2026-03-15 18:25:07;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:25:07;smartcity-traffic;Zone-Rabat-Centre;Trafic : 14 véhicules détectés.
+2026-03-15 18:25:07;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":96} dB
+2026-03-15 18:25:12;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:25:12;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 418,22 ppm
+2026-03-15 18:25:12;smartcity-traffic;Zone-Rabat-Centre;Trafic : 36 véhicules détectés.
+2026-03-15 18:25:12;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":94} dB
+2026-03-15 18:25:17;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:25:17;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 566,05 ppm
+2026-03-15 18:25:17;smartcity-traffic;Zone-Rabat-Centre;Trafic : 27 véhicules détectés.
+2026-03-15 18:25:17;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":82} dB
+2026-03-15 18:25:22;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 563,49 ppm
+2026-03-15 18:25:22;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:25:22;smartcity-traffic;Zone-Rabat-Centre;Trafic : 42 véhicules détectés.
+2026-03-15 18:25:22;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":84} dB
+2026-03-15 18:25:27;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 553,28 ppm
+2026-03-15 18:25:27;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:25:27;smartcity-traffic;Zone-Rabat-Centre;Trafic : 30 véhicules détectés.
+2026-03-15 18:25:27;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":67} dB
+2026-03-15 18:25:32;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:25:32;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 360,53 ppm
+2026-03-15 18:25:32;smartcity-traffic;Zone-Rabat-Centre;Trafic : 27 véhicules détectés.
+2026-03-15 18:25:32;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":58} dB
+2026-03-15 18:25:37;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 339,18 ppm
+2026-03-15 18:25:37;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:25:37;smartcity-traffic;Zone-Rabat-Centre;Trafic : 16 véhicules détectés.
+2026-03-15 18:25:37;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":52} dB
+2026-03-15 18:25:42;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 370,30 ppm
+2026-03-15 18:25:42;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:25:42;smartcity-traffic;Zone-Rabat-Centre;Trafic : 45 véhicules détectés.
+2026-03-15 18:25:42;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":97} dB
+2026-03-15 18:25:48;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 397,42 ppm
+2026-03-15 18:25:48;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:25:48;smartcity-traffic;Zone-Rabat-Centre;Trafic : 35 véhicules détectés.
+2026-03-15 18:25:48;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":68} dB
+2026-03-15 18:25:53;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 342,97 ppm
+2026-03-15 18:25:53;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:25:53;smartcity-traffic;Zone-Rabat-Centre;Trafic : 18 véhicules détectés.
+2026-03-15 18:25:54;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":94} dB
+2026-03-15 18:25:59;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 545,00 ppm
+2026-03-15 18:25:59;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:25:59;smartcity-traffic;Zone-Rabat-Centre;Trafic : 29 véhicules détectés.
+2026-03-15 18:25:59;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":78} dB
+2026-03-15 18:26:04;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 549,87 ppm
+2026-03-15 18:26:04;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:26:04;smartcity-traffic;Zone-Rabat-Centre;Trafic : 25 véhicules détectés.
+2026-03-15 18:26:04;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":96} dB
+2026-03-15 18:26:10;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:26:10;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 355,91 ppm
+2026-03-15 18:26:10;smartcity-traffic;Zone-Rabat-Centre;Trafic : 44 véhicules détectés.
+2026-03-15 18:26:10;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":62} dB
+2026-03-15 18:26:15;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 455,85 ppm
+2026-03-15 18:26:15;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:26:15;smartcity-traffic;Zone-Rabat-Centre;Trafic : 32 véhicules détectés.
+2026-03-15 18:26:15;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":85} dB
+2026-03-15 18:26:20;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 400,45 ppm
+2026-03-15 18:26:20;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:26:20;smartcity-traffic;Zone-Rabat-Centre;Trafic : 48 véhicules détectés.
+2026-03-15 18:26:20;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":77} dB
+2026-03-15 18:26:25;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 567,54 ppm
+2026-03-15 18:26:25;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:26:25;smartcity-traffic;Zone-Rabat-Centre;Trafic : 14 véhicules détectés.
+2026-03-15 18:26:25;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":77} dB
+2026-03-15 18:26:30;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 540,39 ppm
+2026-03-15 18:26:30;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:26:30;smartcity-traffic;Zone-Rabat-Centre;Trafic : 10 véhicules détectés.
+2026-03-15 18:26:30;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":81} dB
+2026-03-15 18:26:36;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 363,52 ppm
+2026-03-15 18:26:36;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:26:36;smartcity-traffic;Zone-Rabat-Centre;Trafic : 31 véhicules détectés.
+2026-03-15 18:26:36;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":77} dB
+2026-03-15 18:26:41;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:26:41;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 332,69 ppm
+2026-03-15 18:26:41;smartcity-traffic;Zone-Rabat-Centre;Trafic : 19 véhicules détectés.
+2026-03-15 18:26:41;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":49} dB
+2026-03-15 18:26:46;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 361,14 ppm
+2026-03-15 18:26:46;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:26:46;smartcity-traffic;Zone-Rabat-Centre;Trafic : 17 véhicules détectés.
+2026-03-15 18:26:46;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":74} dB
+2026-03-15 18:26:51;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:26:51;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 455,72 ppm
+2026-03-15 18:26:51;smartcity-traffic;Zone-Rabat-Centre;Trafic : 32 véhicules détectés.
+2026-03-15 18:26:51;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":53} dB
+2026-03-15 18:26:56;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 400,08 ppm
+2026-03-15 18:26:56;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:26:56;smartcity-traffic;Zone-Rabat-Centre;Trafic : 44 véhicules détectés.
+2026-03-15 18:26:56;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":69} dB
+2026-03-15 18:27:01;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:27:01;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 349,79 ppm
+2026-03-15 18:27:01;smartcity-traffic;Zone-Rabat-Centre;Trafic : 45 véhicules détectés.
+2026-03-15 18:27:01;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":75} dB
+2026-03-15 18:27:06;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 436,01 ppm
+2026-03-15 18:27:06;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:27:06;smartcity-traffic;Zone-Rabat-Centre;Trafic : 20 véhicules détectés.
+2026-03-15 18:27:06;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":60} dB
+2026-03-15 18:27:11;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:27:11;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 331,74 ppm
+2026-03-15 18:27:11;smartcity-traffic;Zone-Rabat-Centre;Trafic : 23 véhicules détectés.
+2026-03-15 18:27:11;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":95} dB
+2026-03-15 18:27:16;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 457,96 ppm
+2026-03-15 18:27:16;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:27:16;smartcity-traffic;Zone-Rabat-Centre;Trafic : 42 véhicules détectés.
+2026-03-15 18:27:16;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":76} dB
+2026-03-15 18:27:21;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 561,55 ppm
+2026-03-15 18:27:21;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : INFO | Action : Aucune action
+2026-03-15 18:27:21;smartcity-traffic;Zone-Rabat-Centre;Trafic : 48 véhicules détectés.
+2026-03-15 18:27:21;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":91} dB
+2026-03-15 18:27:26;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 586,92 ppm
+2026-03-15 18:27:26;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:27:26;smartcity-traffic;Zone-Rabat-Centre;Trafic : 17 véhicules détectés.
+2026-03-15 18:27:26;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":79} dB
+2026-03-15 18:27:31;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 323,99 ppm
+2026-03-15 18:27:31;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Accident mineur
+2026-03-15 18:27:31;smartcity-traffic;Zone-Rabat-Centre;Trafic : 36 véhicules détectés.
+2026-03-15 18:27:31;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":88} dB
+2026-03-15 18:27:37;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 433,11 ppm
+2026-03-15 18:27:37;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:27:37;smartcity-traffic;Zone-Rabat-Centre;Trafic : 44 véhicules détectés.
+2026-03-15 18:27:37;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":65} dB
+2026-03-15 18:27:42;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 518,60 ppm
+2026-03-15 18:27:42;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Embouteillage détecté
+2026-03-15 18:27:42;smartcity-traffic;Zone-Rabat-Centre;Trafic : 46 véhicules détectés.
+2026-03-15 18:27:42;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":88} dB
+2026-03-15 18:27:47;smartcity-pollution;CAPTEUR-RABAT-01;Taux CO2 : 508,06 ppm
+2026-03-15 18:27:47;smartcity-alertes;Avenue Mohammed V - Rabat;Urgence : URGENCE | Action : Alerte visuelle : Véhicule arrêté
+2026-03-15 18:27:47;smartcity-traffic;Zone-Rabat-Centre;Trafic : 26 véhicules détectés.
+2026-03-15 18:27:47;smartcity-noise;Zone-Rabat-Bruit;Niveau : {"capteurId":"BRUIT-RABAT-AGDAL", "decibels":62} dB
