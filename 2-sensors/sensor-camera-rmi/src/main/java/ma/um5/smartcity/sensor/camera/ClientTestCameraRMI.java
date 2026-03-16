@@ -13,7 +13,7 @@ public class ClientTestCameraRMI {
 
             // 2. On appelle la méthode COMME SI elle était locale ! (C'est la magie de RMI)
             System.out.println("Déclenchement de l'analyse d'image à distance...\n");
-            Alerte alerteRecue = camera.analyserImage();
+            Alerte alerteRecue = camera.analyserImage("Centre");
 
             // 3. On affiche le résultat désérialisé
             System.out.println("=== ALERTE REÇUE DEPUIS LA CAMÉRA ===");

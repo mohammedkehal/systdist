@@ -6,5 +6,5 @@ import java.rmi.RemoteException;
 
 public interface CameraService extends Remote {
     // Méthode que le service central appellera à distance pour obtenir une analyse d'image
-    Alerte analyserImage() throws RemoteException;
+    Alerte analyserImage(String zone) throws RemoteException;
 }

@@ -8,7 +8,7 @@ import java.rmi.registry.Registry;
 
 public class CameraRmiClient {
 
-    public Alerte lireAlerteCamera() {
+    public Alerte lireAlerteCamera(String zone) {
         try {
             System.out.println("Service Central : Connexion à la Caméra (RMI)...");
 
@@ -19,7 +19,7 @@ public class CameraRmiClient {
             CameraService camera = (CameraService) registry.lookup("CameraService");
 
             // 3. On déclenche l'analyse à distance !
-            return camera.analyserImage();
+            return camera.analyserImage(zone);
 
         } catch (Exception e) {
             System.err.println("❌ Erreur de connexion RMI (Caméra) : " + e.getMessage());
@@ -30,7 +30,7 @@ public class CameraRmiClient {
     // --- TEST IMMÉDIAT ---
     public static void main(String[] args) {
         CameraRmiClient client = new CameraRmiClient();
-        Alerte alerte = client.lireAlerteCamera();
+        Alerte alerte = client.lireAlerteCamera("Centre");
 
         if (alerte != null) {
             System.out.println("✅ Succès ! Alerte interceptée par le Service Central :");

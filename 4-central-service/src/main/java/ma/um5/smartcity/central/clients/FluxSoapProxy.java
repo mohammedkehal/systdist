@@ -1,6 +1,7 @@
 package ma.um5.smartcity.central.clients;
 
 import jakarta.jws.WebMethod;
+import jakarta.jws.WebParam;
 import jakarta.jws.WebService;
 import ma.um5.smartcity.models.Vehicule;
 import java.util.List;
@@ -10,5 +11,5 @@ import java.util.List;
 public interface FluxSoapProxy {
 
     @WebMethod
-    List<Vehicule> getFluxVehicules();
+    List<Vehicule> getFluxVehicules(@WebParam(name = "zone") String zone);
 }

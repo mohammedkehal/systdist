@@ -2,20 +2,30 @@ package ma.um5.smartcity.actuator.trafficlight;
 
 import jakarta.jws.WebService;
 
+import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
+
 @WebService(endpointInterface = "ma.um5.smartcity.actuator.trafficlight.TrafficLightRPC")
 public class TrafficLightRPCImpl implements TrafficLightRPC {
 
-    private static String etatActuel = "VERT";
+    private static final Map<String, String> ETATS_PAR_ZONE = new ConcurrentHashMap<>();
 
-    @Override
-    public String getStatus() {
-        return etatActuel;
+    private String normalizeZone(String zone) {
+        return zone == null || zone.isBlank() ? "Centre" : zone.trim();
     }
 
     @Override
-    public String setStatus(String nouvelEtat) {
-        etatActuel = nouvelEtat.toUpperCase();
-        System.out.println("🚨 [ACTIONNEUR] Ordre reçu via RPC ! Le feu passe au : " + etatActuel);
-        return "Succès : le feu est maintenant " + etatActuel;
+    public String getStatus(String zone) {
+        String normalizedZone = normalizeZone(zone);
+        return ETATS_PAR_ZONE.getOrDefault(normalizedZone, "VERT");
+    }
+
+    @Override
+    public String setStatus(String zone, String nouvelEtat) {
+        String normalizedZone = normalizeZone(zone);
+        String nextState = (nouvelEtat == null || nouvelEtat.isBlank()) ? "VERT" : nouvelEtat.toUpperCase();
+        ETATS_PAR_ZONE.put(normalizedZone, nextState);
+        System.out.println("[ACTIONNEUR] Ordre RPC recu pour " + normalizedZone + " -> " + nextState);
+        return "Succes : le feu de " + normalizedZone + " est maintenant " + nextState;
     }
 }

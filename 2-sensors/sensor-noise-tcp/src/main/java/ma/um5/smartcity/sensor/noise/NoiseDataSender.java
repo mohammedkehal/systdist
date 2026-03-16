@@ -1,11 +1,13 @@
 package ma.um5.smartcity.sensor.noise;
 
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
 import java.io.PrintWriter;
 import java.net.Socket;
 import java.util.Random;
 
 public class NoiseDataSender implements Runnable {
-    private Socket clientSocket;
+    private final Socket clientSocket;
 
     public NoiseDataSender(Socket socket) {
         this.clientSocket = socket;
@@ -13,28 +15,37 @@ public class NoiseDataSender implements Runnable {
 
     @Override
     public void run() {
-        // PrintWriter permet d'écrire du texte facilement dans le flux réseau
-        try (PrintWriter out = new PrintWriter(clientSocket.getOutputStream(), true)) {
+        try (
+            BufferedReader in = new BufferedReader(new InputStreamReader(clientSocket.getInputStream()));
+            PrintWriter out = new PrintWriter(clientSocket.getOutputStream(), true)
+        ) {
             Random random = new Random();
+            String zone = in.readLine();
+            String normalizedZone = zone == null || zone.isBlank() ? "Centre" : zone.trim();
 
-            System.out.println("Début de la transmission des données de bruit...");
-
-            // Boucle infinie : le capteur envoie des données tant que la connexion est ouverte
-            while (!clientSocket.isClosed()) {
-                // Simule un niveau sonore entre 40 et 100 dB (décibels) à Rabat
-                int decibels = 40 + random.nextInt(60);
-
-                // On formate la donnée en un petit JSON simple à la main
-                String data = String.format("{\"capteurId\":\"BRUIT-RABAT-AGDAL\", \"decibels\":%d}", decibels);
-
-                out.println(data); // Envoi sur le réseau
-                System.out.println("Transmis : " + data);
-
-                // Pause de 2 secondes avant la prochaine lecture
-                Thread.sleep(2000);
+            int baseLevel;
+            if ("Centre".equalsIgnoreCase(normalizedZone)) {
+                baseLevel = 74;
+            } else if ("Agdal".equalsIgnoreCase(normalizedZone)) {
+                baseLevel = 68;
+            } else if ("Hay Riad".equalsIgnoreCase(normalizedZone)) {
+                baseLevel = 63;
+            } else {
+                baseLevel = 58;
             }
+
+            int decibels = Math.max(42, Math.min(98, baseLevel + random.nextInt(12) - 4));
+            String data = String.format(
+                "{\"capteurId\":\"BRUIT-%s\",\"zone\":\"%s\",\"decibels\":%d}",
+                normalizedZone.toUpperCase().replace(" ", "-"),
+                normalizedZone,
+                decibels
+            );
+
+            out.println(data);
+            System.out.println("Transmis : " + data);
         } catch (Exception e) {
-            System.out.println("Connexion terminée avec le client.");
+            System.out.println("Connexion terminee avec le client.");
         }
     }
 }

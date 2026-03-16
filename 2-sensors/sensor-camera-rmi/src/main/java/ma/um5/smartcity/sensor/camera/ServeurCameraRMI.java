@@ -19,6 +19,9 @@ public class ServeurCameraRMI {
             System.out.println("Démarrage du capteur Caméra (RMI)...");
             System.out.println("Capteur RMI prêt et en attente sur : " + url);
 
+            // Keep the server process alive so the registry and remote object remain reachable.
+            Thread.currentThread().join();
+
         } catch (Exception e) {
             System.err.println("Erreur au démarrage du serveur RMI : " + e.getMessage());
             e.printStackTrace();

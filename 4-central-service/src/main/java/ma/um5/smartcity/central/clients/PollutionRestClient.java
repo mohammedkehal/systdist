@@ -5,16 +5,19 @@ import jakarta.ws.rs.client.ClientBuilder;
 import jakarta.ws.rs.client.WebTarget;
 import jakarta.ws.rs.core.MediaType;
 import ma.um5.smartcity.models.PollutionData;
+import java.net.URLEncoder;
+import java.nio.charset.StandardCharsets;
 
 public class PollutionRestClient {
     // L'adresse exacte de ton capteur REST
     private static final String REST_URI = "http://localhost:8082/pollution";
 
-    public PollutionData collecterDonnees() {
+    public PollutionData collecterDonnees(String zone) {
         try {
             // 1. Création du client HTTP
             Client client = ClientBuilder.newClient();
-            WebTarget target = client.target(REST_URI);
+            WebTarget target = client.target(REST_URI)
+                    .queryParam("zone", URLEncoder.encode(zone, StandardCharsets.UTF_8));
 
             // 2. Requête GET et transformation magique du JSON en objet PollutionData
             return target.request(MediaType.APPLICATION_JSON).get(PollutionData.class);
@@ -30,7 +33,7 @@ public class PollutionRestClient {
         System.out.println("Service Central : Tentative de lecture de la pollution...");
 
         PollutionRestClient client = new PollutionRestClient();
-        PollutionData data = client.collecterDonnees();
+        PollutionData data = client.collecterDonnees("Centre");
 
         if (data != null) {
             System.out.println("✅ Succès ! Données intégrées dans la mémoire centrale :");

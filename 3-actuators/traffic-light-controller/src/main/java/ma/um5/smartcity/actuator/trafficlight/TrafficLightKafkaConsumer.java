@@ -13,9 +13,8 @@ import java.util.Properties;
 public class TrafficLightKafkaConsumer {
 
     public static void main(String[] args) {
-        System.out.println("=== 🚦 DÉMARRAGE DE L'ACTIONNEUR DES FEUX DE CIRCULATION (KAFKA) ===");
+        System.out.println("=== DEMARRAGE DE L'ACTIONNEUR DES FEUX DE CIRCULATION (KAFKA) ===");
 
-        // 1. Configuration du Consommateur Kafka
         Properties props = new Properties();
         props.put(ConsumerConfig.BOOTSTRAP_SERVERS_CONFIG, "localhost:9092");
         props.put(ConsumerConfig.GROUP_ID_CONFIG, "groupe-feux-circulation");
@@ -23,22 +22,30 @@ public class TrafficLightKafkaConsumer {
         props.put(ConsumerConfig.VALUE_DESERIALIZER_CLASS_CONFIG, StringDeserializer.class.getName());
 
         KafkaConsumer<String, String> consumer = new KafkaConsumer<>(props);
+        TrafficLightRpcClient rpcClient = new TrafficLightRpcClient();
 
-        // 2. On s'abonne au topic des alertes d'urgence
         consumer.subscribe(Collections.singletonList("smartcity-alertes"));
-        System.out.println("✅ Feux de circulation en écoute sur le réseau d'urgence...\n");
+        System.out.println("Feux de circulation en ecoute sur le reseau d'urgence.");
 
-        // 3. Boucle infinie pour écouter les alertes
         while (true) {
             ConsumerRecords<String, String> records = consumer.poll(Duration.ofMillis(1000));
 
             for (ConsumerRecord<String, String> record : records) {
-                System.out.println("🚨 [ALERTE REÇUE PAR LES FEUX DE CIRCULATION]");
-                System.out.println("   📍 Zone concernée : " + record.key());
-                System.out.println("   📄 Détails : " + record.value());
+                String zone = record.key();
+                String message = record.value();
 
-                // Action métier (simulation de changement des feux)
-                System.out.println("   🔴 ACTION IMMÉDIATE : Passage de tous les feux au ROUGE dans la " + record.key() + " pour bloquer le trafic !");
+                System.out.println("[ALERTE RECU PAR LES FEUX]");
+                System.out.println("   Zone : " + zone);
+                System.out.println("   Details : " + message);
+
+                try {
+                    String nextState = message != null && message.toLowerCase().contains("aucune action") ? "VERT" : "ROUGE";
+                    String response = rpcClient.setStatus(zone, nextState);
+                    System.out.println("   ACTION RPC : " + response);
+                } catch (Exception e) {
+                    System.err.println("   ERREUR RPC : " + e.getMessage());
+                }
+
                 System.out.println("--------------------------------------------------");
             }
         }

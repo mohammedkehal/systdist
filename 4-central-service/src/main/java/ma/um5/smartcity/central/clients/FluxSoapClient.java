@@ -10,7 +10,7 @@ import java.util.List;
 
 public class FluxSoapClient {
 
-    public List<Vehicule> collecterDonnees() {
+    public List<Vehicule> collecterDonnees(String zone) {
         try {
             // 1. L'adresse du contrat WSDL
             URL url = new URL("http://localhost:8081/flux?wsdl");
@@ -23,7 +23,7 @@ public class FluxSoapClient {
 
             // 4. On utilise notre Proxy pour appeler la méthode à distance
             FluxSoapProxy proxy = service.getPort(FluxSoapProxy.class);
-            return proxy.getFluxVehicules();
+            return proxy.getFluxVehicules(zone);
 
         } catch (Exception e) {
             System.err.println("❌ Erreur de connexion au capteur de flux (SOAP) : " + e.getMessage());
@@ -36,7 +36,7 @@ public class FluxSoapClient {
         System.out.println("Service Central : Interrogation du capteur de flux (SOAP)...");
 
         FluxSoapClient client = new FluxSoapClient();
-        List<Vehicule> vehicules = client.collecterDonnees();
+        List<Vehicule> vehicules = client.collecterDonnees("Centre");
 
         if (vehicules != null && !vehicules.isEmpty()) {
             System.out.println("✅ Succès ! Flux de trafic récupéré :");
