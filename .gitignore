@@ -1,0 +1,13 @@
+# Fichiers compilés Maven
+target/
+*.class
+
+# Fichiers de configuration IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Fichiers de logs et OS
+*.log
+.DS_Store
+Thumbs.db
